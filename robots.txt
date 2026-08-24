@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /search/
+Disallow: /pricing.html
+Disallow: /404/
+
+Sitemap: https://infinityframes.store/sitemap.xml

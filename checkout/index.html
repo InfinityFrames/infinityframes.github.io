@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+<title>Checkout | Infinity Frames</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css?v=25">
+  <style>
+    :root{--font-heading:'Anton',sans-serif;--font-body:'Figtree',system-ui,-apple-system,sans-serif;--color-bg:#f7f7f7;--color-surface:#fff;--color-primary:#2c3e2d;--color-accent:#b8860b;--color-text:#1a1a1a;--color-text-muted:#6b6b6b;--color-border:#e0e0e0;--color-error:#b91c1c;--color-error-bg:#fef2f2}
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:var(--font-body);color:var(--color-text);background:var(--color-bg);-webkit-font-smoothing:antialiased}
+    .co-header{background:#fff;border-bottom:1px solid var(--color-border);padding:14px 24px 14px 160px;display:flex;justify-content:flex-start;align-items:center}
+    .co-header a{display:inline-block}
+    .co-header img{height:50px}
+    .co-layout{display:flex;max-width:1120px;margin:0 auto;padding:40px 40px 80px;gap:60px;align-items:flex-start}
+    .co-form{flex:1;max-width:560px}
+    .co-summary{width:400px;flex-shrink:0;position:sticky;top:80px}
+    .co-section-title{font-family:var(--font-body);font-size:1.1rem;font-weight:600;color:var(--color-text);margin-bottom:20px}
+    .co-divider{border:none;border-top:1px solid var(--color-border);margin:32px 0}
+    .co-group{margin-bottom:16px}
+.co-input{width:100%;padding:16px 18px;border:1.5px solid var(--color-border);border-radius:12px;font-size:.92rem;font-family:var(--font-body);color:var(--color-text);background:#fff;outline:none;transition:border-color .2s}
+    .co-input:focus{border-color:var(--color-text)}
+    .co-input::placeholder{color:#aaa}
+    .co-row{display:flex;gap:12px}
+    .co-row .co-group{flex:1}
+    .co-select{width:100%;padding:16px 18px;border:1.5px solid var(--color-border);border-radius:12px;font-size:.92rem;font-family:var(--font-body);color:var(--color-text);background:#fff;outline:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236b6b6b' d='M6 8L1 3h10z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;cursor:pointer}
+    .co-select:focus{border-color:var(--color-text)}
+    .co-hint{font-size:.82rem;color:var(--color-text-muted);margin-top:6px}
+    .co-checkbox{display:flex;align-items:center;gap:10px;margin-top:16px;cursor:pointer}
+    .co-checkbox input[type=checkbox]{width:16px;height:16px;accent-color:var(--color-primary);cursor:pointer}
+    .co-checkbox span{font-size:.85rem;color:var(--color-text-muted)}
+    .co-option{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border:1px solid var(--color-border);border-radius:8px;margin-bottom:8px;background:#fff;cursor:pointer}
+    .co-option.selected{border-color:var(--color-primary);background:#f8faf8}
+    .co-option-left{display:flex;align-items:center;gap:10px}
+    .co-option input[type=radio]{width:16px;height:16px;accent-color:var(--color-primary);cursor:pointer}
+    .co-option span{font-size:.92rem}
+    .co-option .price{font-weight:600;font-size:.92rem}
+    .co-option .badge{background:var(--color-primary);color:#fff;font-size:.7rem;font-weight:600;padding:3px 8px;border-radius:4px;text-transform:uppercase;letter-spacing:.03em}
+    .co-place-btn{width:100%;padding:16px;border:none;border-radius:8px;background:var(--color-primary);color:#fff;font-size:1rem;font-family:var(--font-body);font-weight:600;cursor:pointer;transition:opacity .2s;margin-top:24px;letter-spacing:.02em}
+.co-place-btn:hover{opacity:.9}
+    .co-place-btn:disabled{opacity:.5;cursor:not-allowed}
+    .co-place-btn .co-spinner{display:inline-block;width:18px;height:18px;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:co-spin .6s linear infinite;margin-right:8px;vertical-align:middle}
+    @keyframes co-spin{to{transform:rotate(360deg)}}
+    .co-error{background:var(--color-error-bg);border:1px solid #fecaca;color:var(--color-error);font-size:.85rem;padding:12px 16px;border-radius:8px;display:none;margin-bottom:16px}
+        .co-phone-wrap{display:flex;align-items:center;border:1.5px solid var(--color-border);border-radius:12px;background:#fff;overflow:hidden;transition:border-color .2s}
+    .co-phone-wrap:focus-within{border-color:var(--color-text)}
+    .co-input.error,.co-select.error{border-color:var(--color-error)}
+    .co-phone-wrap.error{border-color:var(--color-error)}
+    .co-phone-prefix{display:flex;align-items:center;gap:6px;padding:0 14px;border-right:1px solid var(--color-border);font-size:.92rem;font-family:var(--font-body);color:var(--color-text);white-space:nowrap;flex-shrink:0;cursor:default;user-select:none}
+    .co-phone-prefix span{display:flex;align-items:center}
+    .co-phone-wrap .co-input{border:none;border-radius:0;padding:16px 18px}
+    .co-phone-wrap .co-input:focus{outline:none}
+    .co-field-error{color:var(--color-error);font-size:.8rem;margin-top:6px;display:none}
+    .co-footer{margin-top:32px;padding-top:24px;border-top:1px solid var(--color-border);display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+    .co-footer a{font-size:.82rem;color:var(--color-text-muted);text-decoration:none}
+    .co-footer a:hover{text-decoration:underline}
+    .sum-item{display:flex;gap:14px;margin-bottom:16px}
+    .sum-item:last-child{margin-bottom:0}
+.sum-img{width:72px;height:96px;border-radius:6px;flex-shrink:0;background:#f0f0f0;border:1px solid var(--color-border);position:relative}
+    .sum-img img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+    .sum-qty{position:absolute;top:-6px;right:-6px;background:var(--color-text);color:#fff;font-size:.7rem;font-weight:600;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+    .sum-info{flex:1;min-width:0}
+    .sum-name{font-size:.85rem;font-weight:600;line-height:1.3;margin-bottom:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .sum-meta{font-size:.78rem;color:var(--color-text-muted)}
+    .sum-price{font-size:.88rem;font-weight:600;margin-top:6px}
+    .sum-totals{border-top:1px solid var(--color-border);padding-top:16px;margin-top:16px}
+    .sum-row{display:flex;justify-content:space-between;margin-bottom:10px;font-size:.92rem}
+    .sum-row:last-child{margin-bottom:0}
+    .sum-row.total{font-weight:700;font-size:1.05rem;border-top:1px solid var(--color-border);padding-top:12px;margin-top:12px}
+    .co-empty{text-align:center;padding:40px 20px;color:var(--color-text-muted);font-size:.92rem}
+    .co-empty a{color:var(--color-primary);text-decoration:underline}
+
+    .co-mobile-bar{display:none;background:#fff;border:1px solid var(--color-border);border-radius:8px;margin-top:16px;overflow:hidden}
+    .co-mobile-bar-inner{display:flex;align-items:center;gap:12px;cursor:pointer;padding:12px 16px}
+    .co-mobile-bar-img{width:44px;height:56px;border-radius:4px;flex-shrink:0;background:#f0f0f0;position:relative}
+    .co-mobile-bar-img img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+    .co-mobile-badge{position:absolute;top:-4px;right:-4px;background:var(--color-text);color:#fff;font-size:.6rem;font-weight:700;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+    .co-mobile-bar-info{flex:1;min-width:0}
+    .co-mobile-bar-total{font-weight:700;font-size:.95rem}
+    .co-mobile-bar-count{font-size:.78rem;color:var(--color-text-muted)}
+    .co-mobile-bar-right{display:flex;align-items:center;gap:8px}
+    .co-mobile-bar-price{font-weight:700;font-size:.95rem}
+    .co-mobile-bar-chevron{transition:transform .2s;color:var(--color-text-muted)}
+    .co-mobile-bar-chevron svg{width:16px;height:16px}
+    .co-mobile-bar.open .co-mobile-bar-chevron{transform:rotate(180deg)}
+    .co-mobile-expanded{display:none;padding:0 16px 16px}
+    .co-mobile-bar.open .co-mobile-expanded{display:block}
+    .co-mobile-bar.open .co-mobile-bar-inner{border-bottom:1px solid var(--color-border);margin-bottom:12px;padding-bottom:12px}
+
+    @media(max-width:768px){
+      .co-header{padding:14px 16px}
+      .co-layout{flex-direction:column;padding:24px 16px 60px;gap:32px}
+      .co-summary{width:100%;position:static;display:none}
+      .co-row{flex-direction:column;gap:0}
+      .co-mobile-bar{display:block}
+    }
+  </style>
+</head>
+<body>
+  <header class="co-header">
+    <a href="/" style="font-family:var(--font-body);font-size:1.2rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;color:var(--color-text)">INFINITY FRAMES</a>
+  </header>
+  <main class="co-layout">
+    <div class="co-form">
+      <div id="co-error" class="co-error"></div>
+      <h2 class="co-section-title">Contact</h2>
+      <div class="co-group">
+        <input type="email" class="co-input" id="co-email" placeholder="Email" required autocomplete="email">
+        <div class="co-field-error" id="err-email">Enter an email</div>
+      </div>
+      <label class="co-checkbox">
+        <input type="checkbox" id="co-news" checked>
+        <span>Email me with news and offers</span>
+      </label>
+      <hr class="co-divider">
+      <h2 class="co-section-title">Delivery</h2>
+      <p class="co-hint" style="margin-bottom:16px">This will also be used as your billing address for this order.</p>
+      <div class="co-row">
+        <div class="co-group"><input type="text" class="co-input" id="co-fname" placeholder="First name" required><div class="co-field-error" id="err-fname">Enter a first name</div></div>
+        <div class="co-group"><input type="text" class="co-input" id="co-lname" placeholder="Last name" required><div class="co-field-error" id="err-lname">Enter a last name</div></div>
+      </div>
+      <div class="co-group"><input type="text" class="co-input" id="co-address" placeholder="Address" required><div class="co-field-error" id="err-address">Enter an address</div></div>
+      <div class="co-row">
+        <div class="co-group"><input type="text" class="co-input" id="co-city" placeholder="City" required><div class="co-field-error" id="err-city">Enter a city</div></div>
+        <div class="co-group">
+          <select class="co-select" id="co-emirate" required>
+            <option value="" disabled selected>Emirate</option>
+            <option>Abu Dhabi</option><option>Dubai</option><option>Sharjah</option><option>Ajman</option><option>Umm Al Quwain</option><option>Ras Al Khaimah</option><option>Fujairah</option>
+          </select>
+          <div class="co-field-error" id="err-emirate">Select an emirate</div>
+        </div>
+      </div>
+      <div class="co-group"><div class="co-phone-wrap" id="co-phone-wrap"><span class="co-phone-prefix"><span><svg width="24" height="16" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="6" height="16" fill="#FF0000"/><rect x="6" y="0" width="18" height="5.33" fill="#00732F"/><rect x="6" y="5.33" width="18" height="5.33" fill="#fff"/><rect x="6" y="10.66" width="18" height="5.34" fill="#000"/></svg></span> +971</span><input type="tel" class="co-input" id="co-phone" placeholder="50 123 4567" required autocomplete="tel"></div><div class="co-field-error" id="err-phone">Enter a valid UAE phone number</div></div>
+      <label class="co-checkbox"><input type="checkbox" id="co-save" checked><span>Save this information for next time</span></label>
+      <hr class="co-divider">
+      <h2 class="co-section-title">Shipping method</h2>
+      <div class="co-option selected">
+        <div class="co-option-left"><input type="radio" name="shipping" value="standard" checked><span>Standard</span></div>
+        <span class="price" id="co-ship-price">FREE</span>
+      </div>
+      <p class="co-hint">Delivered within 5-7 business days across the UAE.</p>
+      <hr class="co-divider">
+      <h2 class="co-section-title">Payment</h2>
+      <p class="co-hint" style="margin-bottom:16px">Your order will be confirmed via WhatsApp.</p>
+      <div class="co-option selected">
+        <div class="co-option-left"><input type="radio" name="payment" value="whatsapp" checked><span>Pay via WhatsApp</span></div>
+        <span class="badge">WhatsApp</span>
+      </div>
+      <div class="co-mobile-bar" id="co-mobile-bar" onclick="toggleMobileSummary()">
+        <div class="co-mobile-bar-inner">
+          <div class="co-mobile-bar-img" id="co-mobile-img"></div>
+          <div class="co-mobile-bar-info">
+            <div class="co-mobile-bar-total">Total</div>
+            <div class="co-mobile-bar-count" id="co-mobile-count"></div>
+          </div>
+          <div class="co-mobile-bar-right">
+            <span class="co-mobile-bar-price" id="co-mobile-price"></span>
+            <span class="co-mobile-bar-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+          </div>
+        </div>
+        <div class="co-mobile-expanded" id="co-mobile-expanded"></div>
+      </div>
+      <button class="co-place-btn" id="co-place-btn" onclick="placeOrder()">Pay now</button>
+      <div class="co-footer">
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms of service</a>
+      </div>
+    </div>
+    <div class="co-summary" id="co-summary"></div>
+  </main>
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-app.js";
+    import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js";
+    import { getFirestore, doc, getDoc, setDoc, collection, addDoc } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-firestore.js";
+
+    const WA_NUMBER = '971503909766';
+    const firebaseConfig = {apiKey:"AIzaSyCD-OSn0mQRy2ceU-0vsh0u2rtGoDhna28",authDomain:"infinityframes-store-login.firebaseapp.com",projectId:"infinityframes-store-login",storageBucket:"infinityframes-store-login.firebasestorage.app",messagingSenderId:"698468747345",appId:"1:698468747345:web:466ee7419e087efdecd070"};
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    const auth = getAuth(app);
+
+    let cart = JSON.parse(localStorage.getItem('if_cart') || '[]');
+    if (!cart.length) window.location.href = '/';
+    let currentUser = null;
+
+    function renderSummary() {
+      const el = document.getElementById('co-summary');
+      if (!cart.length) {
+        el.innerHTML = '<div class="co-empty">Your cart is empty.<br><a href="/">Continue shopping</a></div>';
+        document.getElementById('co-place-btn').disabled = true;
+        return;
+      }
+      const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const shipping = 0;
+      const total = subtotal + shipping;
+      const totalQty = cart.reduce((s, i) => s + i.qty, 0);
+
+      let html = '<div class="summary-section"><div style="margin-bottom:16px">';
+      cart.forEach(item => {
+        html += '<div class="sum-item"><div class="sum-img"><img src="/assets/images/Porducts/' + item.image + '" alt="' + item.name + '" loading="lazy"><span class="sum-qty">' + item.qty + '</span></div><div class="sum-info"><div class="sum-name">' + item.name + '</div><div class="sum-meta">' + item.size + ' / ' + item.frame + '</div><div class="sum-price">AED ' + (item.price * item.qty).toFixed(2) + '</div></div></div>';
+      });
+      html += '</div><div class="sum-totals"><div class="sum-row"><span>Subtotal</span><span>AED ' + subtotal.toFixed(2) + '</span></div><div class="sum-row"><span>Shipping</span><span>FREE</span></div><div class="sum-row total"><span>Total</span><span>AED ' + total.toFixed(2) + '</span></div></div></div>';
+      el.innerHTML = html;
+
+      document.getElementById('co-mobile-img').innerHTML = '<img src="/assets/images/Porducts/' + cart[0].image + '" alt="' + cart[0].name + '"><span class="co-mobile-badge">' + totalQty + '</span>';
+      document.getElementById('co-mobile-count').textContent = totalQty + ' item' + (totalQty > 1 ? 's' : '');
+      document.getElementById('co-mobile-price').textContent = 'AED ' + total.toFixed(2);
+
+      let expHtml = '<div style="margin-bottom:16px">';
+      cart.forEach(item => {
+        expHtml += '<div class="sum-item"><div class="sum-img"><img src="/assets/images/Porducts/' + item.image + '" alt="' + item.name + '" loading="lazy"><span class="sum-qty">' + item.qty + '</span></div><div class="sum-info"><div class="sum-name">' + item.name + '</div><div class="sum-meta">' + item.size + ' / ' + item.frame + '</div><div class="sum-price">AED ' + (item.price * item.qty).toFixed(2) + '</div></div></div>';
+      });
+      expHtml += '</div><div class="sum-totals"><div class="sum-row"><span>Subtotal</span><span>AED ' + subtotal.toFixed(2) + '</span></div><div class="sum-row"><span>Shipping</span><span>FREE</span></div><div class="sum-row total"><span>Total</span><span>AED ' + total.toFixed(2) + '</span></div></div>';
+      document.getElementById('co-mobile-expanded').innerHTML = expHtml;
+    }
+
+    window.toggleMobileSummary = function() {
+      document.getElementById('co-mobile-bar').classList.toggle('open');
+    };
+
+    function clearErrors() {
+      document.querySelectorAll('.co-input,.co-select,.co-phone-wrap').forEach(el => el.classList.remove('error'));
+      document.querySelectorAll('.co-field-error').forEach(el => { el.style.display = 'none'; el.textContent = ''; });
+    }
+
+    function fieldError(id, errId, msg) {
+      const el = document.getElementById(id);
+      el.classList.add('error');
+      const err = document.getElementById(errId);
+      if (msg) err.textContent = msg;
+      err.style.display = 'block';
+    }
+
+    function showError(msg) {
+      const el = document.getElementById('co-error');
+      el.textContent = msg;
+      el.style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function hideError() { document.getElementById('co-error').style.display = 'none'; }
+
+    document.querySelectorAll('.co-input,.co-select').forEach(el => {
+      el.addEventListener('input', function() {
+        this.classList.remove('error');
+        const wrap = this.closest('.co-phone-wrap');
+        if (wrap) wrap.classList.remove('error');
+        const err = this.parentElement.querySelector('.co-field-error') || this.closest('.co-group')?.querySelector('.co-field-error');
+        if (err) { err.style.display = 'none'; }
+      });
+    });
+
+    document.getElementById('co-phone').addEventListener('input', function() {
+      let v = this.value.replace(/\D/g, '').substring(0, 9);
+      if (v.length > 3 && v.length <= 6) v = v.substring(0,3) + ' ' + v.substring(3);
+      else if (v.length > 6) v = v.substring(0,3) + ' ' + v.substring(3,6) + ' ' + v.substring(6);
+      this.value = v;
+    });
+
+    const emirateMap = {'dubai':'Dubai','abu dhabi':'Abu Dhabi','sharjah':'Sharjah','ajman':'Ajman','umm al quwain':'Umm Al Quwain','ras al khaimah':'Ras Al Khaimah','fujairah':'Fujairah'};
+    document.getElementById('co-city').addEventListener('input', function() {
+      const val = this.value.trim().toLowerCase();
+      const sel = document.getElementById('co-emirate');
+      if (emirateMap[val] && !sel.value) sel.value = emirateMap[val];
+    });
+
+    async function placeOrder() {
+      clearErrors();
+      let valid = true;
+      const email = document.getElementById('co-email').value.trim();
+      const fname = document.getElementById('co-fname').value.trim();
+      const lname = document.getElementById('co-lname').value.trim();
+      const address = document.getElementById('co-address').value.trim();
+      const city = document.getElementById('co-city').value.trim();
+      const emirate = document.getElementById('co-emirate').value;
+      const phone = document.getElementById('co-phone').value.trim();
+
+      if (!email) { fieldError('co-email','err-email'); valid = false; }
+      if (!fname) { fieldError('co-fname','err-fname'); valid = false; }
+      if (!lname) { fieldError('co-lname','err-lname'); valid = false; }
+      if (!address) { fieldError('co-address','err-address'); valid = false; }
+      if (!city) { fieldError('co-city','err-city'); valid = false; }
+      if (!emirate) { fieldError('co-emirate','err-emirate'); valid = false; }
+      if (!phone) { fieldError('co-phone-wrap','err-phone'); valid = false; }
+      else if (!/^5\d{2}\s?\d{3}\s?\d{3}$/.test(phone.replace(/[\s-]/g, ''))) { fieldError('co-phone-wrap','err-phone','Enter a valid UAE phone number'); valid = false; }
+      if (!cart.length) { showError('Your cart is empty.'); return; }
+      if (!valid) { document.querySelector('.co-input.error,.co-select.error')?.scrollIntoView({behavior:'smooth',block:'center'}); return; }
+
+      const btn = document.getElementById('co-place-btn');
+      btn.innerHTML = '<span class="co-spinner"></span>Processing...';
+      btn.disabled = true;
+
+      try {
+        const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const shipping = 0;
+        const total = subtotal + shipping;
+        const items = cart.map(i => ({ id: i.id, name: i.name, size: i.size, frame: i.frame, price: i.price, qty: i.qty, image: i.image }));
+
+        const orderData = {
+          email, firstName: fname, lastName: lname, address, city, emirate, phone,
+          items, subtotal, shipping, total,
+          status: 'pending',
+          createdAt: new Date().toISOString()
+        };
+        if (currentUser) orderData.userEmail = currentUser.email;
+        await addDoc(collection(db, 'orders'), orderData);
+
+        if (document.getElementById('co-save').checked && currentUser) {
+          try {
+            await setDoc(doc(db, 'users', currentUser.email), {
+              address: { name: fname + ' ' + lname, line1: address, city, phone }
+            }, { merge: true });
+          } catch(e) {}
+        }
+
+        const lines = cart.map(i => '\u2022 ' + i.name + ' (' + i.size + ' / ' + i.frame + ') x' + i.qty + ' \u2014 AED ' + (i.price * i.qty).toFixed(2));
+        const shippingLine = shipping === 0 ? 'FREE' : 'AED ' + shipping.toFixed(2);
+        const msg = encodeURIComponent(
+          'Hello! I\'d like to place an order:\n\n' +
+          lines.join('\n') + '\n\n' +
+          'Subtotal: AED ' + subtotal.toFixed(2) + '\n' +
+          'Shipping: ' + shippingLine + '\n' +
+          '*Total: AED ' + total.toFixed(2) + '*\n\n' +
+          'Name: ' + fname + ' ' + lname + '\n' +
+          'Email: ' + email + '\n' +
+          'Phone: ' + phone + '\n' +
+          'Address: ' + address + ', ' + city + ', ' + emirate + '\n\n' +
+          'Please confirm this order.'
+        );
+
+        localStorage.removeItem('if_cart');
+        window.open('https://wa.me/' + WA_NUMBER + '?text=' + msg, '_blank');
+        window.location.href = '/account/orders/';
+      } catch (err) {
+        console.error('Order error:', err);
+        btn.textContent = 'Pay now';
+        btn.disabled = false;
+        showError('Something went wrong. Please try again.');
+      }
+    }
+
+    onAuthStateChanged(auth, async (user) => {
+      currentUser = user;
+      if (user) {
+        document.getElementById('co-email').value = user.email || '';
+        try {
+          const snap = await getDoc(doc(db, 'users', user.email));
+          if (snap.exists()) {
+            const data = snap.data();
+            if (data.address) {
+              const a = data.address;
+              if (a.name) {
+                const parts = a.name.split(' ');
+                document.getElementById('co-fname').value = parts[0] || '';
+                document.getElementById('co-lname').value = parts.slice(1).join(' ') || '';
+              }
+              if (a.line1) document.getElementById('co-address').value = a.line1;
+              if (a.city) document.getElementById('co-city').value = a.city;
+              if (a.phone) document.getElementById('co-phone').value = a.phone;
+            }
+          }
+        } catch(e) {}
+      }
+      renderSummary();
+    });
+  </script>
+
+  <a href="https://wa.me/971503909766" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <span class="whatsapp-ring whatsapp-ring-1"></span>
+    <span class="whatsapp-ring whatsapp-ring-2"></span>
+    <span class="whatsapp-ring whatsapp-ring-3"></span>
+<span class="whatsapp-orb">
+      <svg viewBox="0 0 24 24" fill="#fff" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </span>
+  </a>
+
+</body>
+</html>
