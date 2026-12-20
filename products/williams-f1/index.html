@@ -86,7 +86,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://infinityframes.store/"},{"@type":"ListItem","position":2,"name":"Cars","item":"https://infinityframes.store/collections/cars/"},{"@type":"ListItem","position":3,"name":"Williams - F1 Team","item":"https://infinityframes.store/products/williams-f1/"}]}</script>
 </head>
 <body><div class="header-wrap">
-  <header class="header">
+  <header class="header"><button class="hamburger" aria-label="Menu" id="hamburger"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-hamburger" viewBox="0 0 18 16"><path fill="currentColor" d="M1 .5a.5.5 0 1 0 0 1h15.71a.5.5 0 0 0 0-1zM.5 8a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1A.5.5 0 0 1 .5 8m0 7a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1a.5.5 0 0 1-.5-.5"></path></svg></button>
+<button class="mobile-close" aria-label="Close menu"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z" fill="currentColor"/></svg></button>
     <div class="logo"><a href="/"><img src="/assets/images/nav22.svg" alt="Infinity Frames" width="120" height="28"></a></div>
     <nav class="nav-desktop" id="nav-desktop">
       <a href="/">Home</a>
@@ -110,8 +111,6 @@
           <span class="cart-count" style="display:none">0</span>
         </button>
       </div>
-    <button class="hamburger" aria-label="Menu" id="hamburger"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-hamburger" viewBox="0 0 18 16"><path fill="currentColor" d="M1 .5a.5.5 0 1 0 0 1h15.71a.5.5 0 0 0 0-1zM.5 8a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1A.5.5 0 0 1 .5 8m0 7a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1a.5.5 0 0 1-.5-.5"></path></svg></button>
-<button class="mobile-close" aria-label="Close menu"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z" fill="currentColor"/></svg></button>
   </header>
 </div>
 
@@ -245,7 +244,7 @@
     document.body.dataset.scrollY = window.scrollY;
     document.body.classList.add('menu-open');
   });
-  function closeMenu(){const menu=document.getElementById('mobile-menu');const collections=document.getElementById('mobile-collections-page');menu?.classList.remove('open');collections?.classList.remove('open');document.body.classList.remove('menu-open');window.scrollTo(0,parseInt(document.body.dataset.scrollY||'0'))}document.querySelector('.mobile-close')?.addEventListener('click',closeMenu);document.getElementById('menu-close')?.addEventListener('click',closeMenu);
+  function closeMenu(){const menu=document.getElementById('mobile-menu');const collections=document.getElementById('mobile-collections-page');menu?.classList.remove('open');collections?.classList.remove('open');document.body.classList.remove('menu-open');const backY=parseInt(document.body.dataset.scrollY||'0');if(window.lenis)window.lenis.scrollTo(backY,{immediate:true});else window.scrollTo(0,backY)}document.querySelector('.mobile-close')?.addEventListener('click',closeMenu);document.getElementById('menu-close')?.addEventListener('click',closeMenu);
   document.addEventListener('click', (e) => {
     if (!e.target.closest('#nav-collections')) document.getElementById('nav-collections')?.classList.remove('open');
   });
@@ -335,5 +334,10 @@
     </span>
   </a>
 
+  <script src="/assets/js/lenis.min.js"></script>
+  <script>
+    window.lenis = new Lenis({ duration: 1.4, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true, touchMultiplier: 1.6 });
+    (function raf(t) { window.lenis.raf(t); requestAnimationFrame(raf); })(performance.now());
+  </script>
 </body>
 </html>

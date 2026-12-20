@@ -304,7 +304,7 @@ body{background:#D5D0CA}
     document.body.dataset.scrollY = window.scrollY;
     document.body.classList.add('menu-open');
   });
-  function closeMenu(){const menu=document.getElementById('mobile-menu');const collections=document.getElementById('mobile-collections-page');menu?.classList.remove('open');collections?.classList.remove('open');document.body.classList.remove('menu-open');window.scrollTo(0,parseInt(document.body.dataset.scrollY||'0'))}document.querySelector('.mobile-close')?.addEventListener('click',closeMenu);document.getElementById('menu-close')?.addEventListener('click',closeMenu);
+  function closeMenu(){const menu=document.getElementById('mobile-menu');const collections=document.getElementById('mobile-collections-page');menu?.classList.remove('open');collections?.classList.remove('open');document.body.classList.remove('menu-open');const backY=parseInt(document.body.dataset.scrollY||'0');if(window.lenis)window.lenis.scrollTo(backY,{immediate:true});else window.scrollTo(0,backY)}document.querySelector('.mobile-close')?.addEventListener('click',closeMenu);document.getElementById('menu-close')?.addEventListener('click',closeMenu);
   document.addEventListener('click', (e) => {
     if (!e.target.closest('#nav-collections')) document.getElementById('nav-collections')?.classList.remove('open');
   });
@@ -320,5 +320,16 @@ body{background:#D5D0CA}
   </a>
 
 <script>(function(){var sel='.cb-date,.cb-giant,.cb-sub,.bp-title,.bp-kicker,.bp-meta';document.querySelectorAll(sel).forEach(function(el){var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n,job=[];while(n=w.nextNode()){var c=n.parentNode.getAttribute?n.parentNode.getAttribute('class')||'':'';if(/[0-9']/.test(n.nodeValue)&&c.indexOf('od1')<0)job.push(n)}job.forEach(function(n){var f=document.createDocumentFragment();n.nodeValue.split(/([0-9'])/).forEach(function(p,i){if(i%2){var s=document.createElement('span');s.className='od1';s.textContent=p;f.appendChild(s)}else if(p)f.appendChild(document.createTextNode(p))});n.parentNode.replaceChild(f,n)})})})()</script>
+  <script>
+    Store.init().then(() => {
+      document.getElementById('collections-dropdown').innerHTML = Store.renderCollectionDropdown();
+      document.getElementById('mobile-collections-page').innerHTML = Store.renderMobileCollectionsPage();
+    }).catch(e => console.error('Store init error:', e));
+  </script>
+  <script src="/assets/js/lenis.min.js"></script>
+  <script>
+    window.lenis = new Lenis({ duration: 1.4, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true, touchMultiplier: 1.6 });
+    (function raf(t) { window.lenis.raf(t); requestAnimationFrame(raf); })(performance.now());
+  </script>
 </body>
 </html>

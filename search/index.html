@@ -21,7 +21,8 @@
 <link rel="stylesheet" href="/assets/css/style.css?v=29">
   <style>
     .search-page{max-width:800px;margin:0 auto;padding:64px 24px 96px;text-align:center}
-    .search-title{font-family:var(--font-heading);font-size:2rem;text-transform:uppercase;margin-bottom:32px;color:var(--color-primary)}
+    @font-face{font-family:'Oddval Variable';src:url('../assets/fonts/oddval-variable.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:swap}
+.search-title{font-family:'Oddval Variable',var(--font-heading);font-size:2rem;text-transform:uppercase;margin-bottom:32px;color:var(--color-primary)}
     .search-box{position:relative;border:1px solid #ccc;display:flex;align-items:center;overflow:visible}
     .search-box input{flex:1;padding:16px 20px;border:none;font-size:1rem;font-family:var(--font-body);color:var(--color-text);outline:none;background:#fff}
     .search-box input::placeholder{color:var(--color-text-muted)}
@@ -261,7 +262,7 @@
       document.body.dataset.scrollY = window.scrollY;
       document.body.classList.add('menu-open');
     });
-    function closeMenu(){const menu=document.getElementById('mobile-menu');const collections=document.getElementById('mobile-collections-page');menu?.classList.remove('open');collections?.classList.remove('open');document.body.classList.remove('menu-open');window.scrollTo(0,parseInt(document.body.dataset.scrollY||'0'))}document.querySelector('.mobile-close')?.addEventListener('click',closeMenu);document.getElementById('menu-close')?.addEventListener('click',closeMenu);
+    function closeMenu(){const menu=document.getElementById('mobile-menu');const collections=document.getElementById('mobile-collections-page');menu?.classList.remove('open');collections?.classList.remove('open');document.body.classList.remove('menu-open');const backY=parseInt(document.body.dataset.scrollY||'0');if(window.lenis)window.lenis.scrollTo(backY,{immediate:true});else window.scrollTo(0,backY)}document.querySelector('.mobile-close')?.addEventListener('click',closeMenu);document.getElementById('menu-close')?.addEventListener('click',closeMenu);
     document.addEventListener('click', (e) => {
       if (!e.target.closest('#nav-collections')) document.getElementById('nav-collections')?.classList.remove('open');
       if (!e.target.closest('#search-box')) document.getElementById('search-dropdown').classList.remove('open');
@@ -332,5 +333,10 @@
     </span>
   </a>
 
+  <script src="/assets/js/lenis.min.js"></script>
+  <script>
+    window.lenis = new Lenis({ duration: 1.4, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true, touchMultiplier: 1.6 });
+    (function raf(t) { window.lenis.raf(t); requestAnimationFrame(raf); })(performance.now());
+  </script>
 </body>
 </html>

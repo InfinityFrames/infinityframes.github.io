@@ -8,5 +8,10 @@
 <title>Sheikhs | Infinity Frames</title>
 <script>window.location.replace("/collections/sheikhs/");</script>
 </head>
-<body><p><a href="/collections/sheikhs/">Sheikhs collection</a></p></body>
+<body><p><a href="/collections/sheikhs/">Sheikhs collection</a></p>  <script src="/assets/js/lenis.min.js"></script>
+  <script>
+    window.lenis = new Lenis({ duration: 1.4, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true, touchMultiplier: 1.6 });
+    (function raf(t) { window.lenis.raf(t); requestAnimationFrame(raf); })(performance.now());
+  </script>
+</body>
 </html>

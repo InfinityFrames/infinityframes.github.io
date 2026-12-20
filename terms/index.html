@@ -79,14 +79,13 @@
     <div class="logo"><a href="/"><img src="/assets/images/nav22.svg" alt="Infinity Frames" width="120" height="28"></a></div>
     <nav class="nav-desktop" id="nav-desktop">
       <a href="/">Home</a>
+      <a href="/collections/all">ALL POSTERS</a>
       <a href="/collections/new-drops">New Drops</a>
       <a href="/blog/">Blog</a>
       <div class="nav-collections-wrap" id="nav-collections">
         <span class="nav-collections-trigger" onclick="this.parentElement.classList.toggle('open')">Collections <svg width="10" height="6" viewBox="0 0 10 6" fill="none" style="margin-left:4px;vertical-align:middle"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         <div class="collections-dropdown" id="collections-dropdown"></div>
       </div>
-
-      <a href="/collections/all">Shop All</a>
     </nav>
       <div class="header-icons">
         <a href="/search/" class="header-icon" aria-label="Search">
@@ -407,7 +406,7 @@
     document.body.dataset.scrollY = window.scrollY;
     document.body.classList.add('menu-open');
   });
-  function closeMenu(){const menu=document.getElementById('mobile-menu');const collections=document.getElementById('mobile-collections-page');menu?.classList.remove('open');collections?.classList.remove('open');document.body.classList.remove('menu-open');window.scrollTo(0,parseInt(document.body.dataset.scrollY||'0'))}document.querySelector('.mobile-close')?.addEventListener('click',closeMenu);document.getElementById('menu-close')?.addEventListener('click',closeMenu);
+  function closeMenu(){const menu=document.getElementById('mobile-menu');const collections=document.getElementById('mobile-collections-page');menu?.classList.remove('open');collections?.classList.remove('open');document.body.classList.remove('menu-open');const backY=parseInt(document.body.dataset.scrollY||'0');if(window.lenis)window.lenis.scrollTo(backY,{immediate:true});else window.scrollTo(0,backY)}document.querySelector('.mobile-close')?.addEventListener('click',closeMenu);document.getElementById('menu-close')?.addEventListener('click',closeMenu);
   document.addEventListener('click', (e) => {
     if (!e.target.closest('#nav-collections')) document.getElementById('nav-collections')?.classList.remove('open');
   });
@@ -422,5 +421,16 @@
     </span>
   </a>
 
+  <script>
+    Store.init().then(() => {
+      document.getElementById('collections-dropdown').innerHTML = Store.renderCollectionDropdown();
+      document.getElementById('mobile-collections-page').innerHTML = Store.renderMobileCollectionsPage();
+    }).catch(e => console.error('Store init error:', e));
+  </script>
+  <script src="/assets/js/lenis.min.js"></script>
+  <script>
+    window.lenis = new Lenis({ duration: 1.4, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true, touchMultiplier: 1.6 });
+    (function raf(t) { window.lenis.raf(t); requestAnimationFrame(raf); })(performance.now());
+  </script>
 </body>
 </html>

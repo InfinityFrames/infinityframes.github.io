@@ -10,10 +10,10 @@
   <meta name="robots" content="noindex,nofollow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css?v=29">
   <style>
-    :root{--font-heading:'Anton',sans-serif;--font-body:'Figtree',system-ui,-apple-system,sans-serif;--color-bg:#f7f7f7;--color-surface:#fff;--color-primary:#2c3e2d;--color-accent:#b8860b;--color-text:#1a1a1a;--color-text-muted:#6b6b6b;--color-border:#e0e0e0;--color-error:#b91c1c;--color-error-bg:#fef2f2}
+    :root{--font-heading:'Figtree',system-ui,sans-serif;--font-body:'Figtree',system-ui,-apple-system,sans-serif;--color-bg:#f7f7f7;--color-surface:#fff;--color-primary:#2c3e2d;--color-accent:#b8860b;--color-text:#1a1a1a;--color-text-muted:#6b6b6b;--color-border:#e0e0e0;--color-error:#b91c1c;--color-error-bg:#fef2f2}
     *{margin:0;padding:0;box-sizing:border-box}
     body{font-family:var(--font-body);color:var(--color-text);background:var(--color-bg);-webkit-font-smoothing:antialiased}
     .co-header{background:#fff;border-bottom:1px solid var(--color-border);padding:14px 24px 14px 160px;display:flex;justify-content:flex-start;align-items:center}
@@ -506,5 +506,10 @@
     </span>
   </a>
 
+  <script src="/assets/js/lenis.min.js"></script>
+  <script>
+    window.lenis = new Lenis({ duration: 1.4, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true, touchMultiplier: 1.6 });
+    (function raf(t) { window.lenis.raf(t); requestAnimationFrame(raf); })(performance.now());
+  </script>
 </body>
 </html>
