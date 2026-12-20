@@ -144,7 +144,7 @@
         <a class="bp-back" href="/blog/">&larr; All articles</a>
         <p class="bp-kicker">STYLING</p>
         <h1 class="bp-title">Best Wall Art for Small Apartments</h1>
-        <p class="bp-meta">Published November 24, 2026 &mdash; 5 min read</p>
+        <p class="bp-meta">Published November <span class="od1">2</span><span class="od1">4</span>, <span class="od1">2</span><span class="od1">0</span><span class="od1">2</span><span class="od1">6</span> &mdash; <span class="od1">5</span> min read</p>
       </div>
       <div class="bp-right legal-page blog-post">
 <style>
@@ -324,6 +324,6 @@ body{background:#D5D0CA}
     </span>
   </a>
 
-<script>(function(){var sel='.cb-date,.cb-giant,.cb-sub,.bp-title,.bp-kicker,.bp-meta';document.querySelectorAll(sel).forEach(function(el){var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n,job=[];while(n=w.nextNode()){var c=n.parentNode.getAttribute?n.parentNode.getAttribute('class')||'':'';if(n.nodeValue.indexOf('1')>-1&&c.indexOf('od1')<0)job.push(n)}job.forEach(function(n){var f=document.createDocumentFragment();n.nodeValue.split('1').forEach(function(p,i){if(i){var s=document.createElement('span');s.className='od1';s.textContent='1';f.appendChild(s)}if(p)f.appendChild(document.createTextNode(p))});n.parentNode.replaceChild(f,n)})})})()</script>
+<script>(function(){var sel='.cb-date,.cb-giant,.cb-sub,.bp-title,.bp-kicker,.bp-meta';document.querySelectorAll(sel).forEach(function(el){var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n,job=[];while(n=w.nextNode()){var c=n.parentNode.getAttribute?n.parentNode.getAttribute('class')||'':'';if(/[0-9']/.test(n.nodeValue)&&c.indexOf('od1')<0)job.push(n)}job.forEach(function(n){var f=document.createDocumentFragment();n.nodeValue.split(/([0-9'])/).forEach(function(p,i){if(i%2){var s=document.createElement('span');s.className='od1';s.textContent=p;f.appendChild(s)}else if(p)f.appendChild(document.createTextNode(p))});n.parentNode.replaceChild(f,n)})})})()</script>
 </body>
 </html>
