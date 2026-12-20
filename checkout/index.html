@@ -9,9 +9,9 @@
 <title>Checkout | Infinity Frames</title>
   <meta name="robots" content="noindex,nofollow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=25">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css?v=29">
   <style>
     :root{--font-heading:'Anton',sans-serif;--font-body:'Figtree',system-ui,-apple-system,sans-serif;--color-bg:#f7f7f7;--color-surface:#fff;--color-primary:#2c3e2d;--color-accent:#b8860b;--color-text:#1a1a1a;--color-text-muted:#6b6b6b;--color-border:#e0e0e0;--color-error:#b91c1c;--color-error-bg:#fef2f2}
     *{margin:0;padding:0;box-sizing:border-box}
@@ -102,6 +102,56 @@
       .co-mobile-bar{display:block}
     }
   </style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4YL1GQRSX6"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4YL1GQRSX6");</script>
+<style>
+/* ===== Fathom-style footer - home page only (design proposal) ===== */
+.ftr{background:var(--color-footer);color:#fff;padding:64px 24px 34px;font-family:var(--font-body)}
+.ftr-inner{max-width:1180px;margin:0 auto}
+.ftr-top{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap}
+.ftr-cols{display:flex;gap:64px;flex-wrap:wrap}
+.ftr-col{display:flex;flex-direction:column;min-width:152px}
+.ftr-col-title{margin:0 0 14px;font-size:1rem;letter-spacing:.01em;text-transform:uppercase;font-weight:600;color:#fff}
+.ftr-col a{color:rgba(255,255,255,.75);text-decoration:none;font-size:1rem;font-weight:300;letter-spacing:.02em;text-transform:uppercase;padding:5px 0;transition:color .15s ease}
+.ftr-col a:hover{color:#fff}
+.ftr-side{display:flex;flex-direction:column;gap:14px;width:336px;max-width:100%}
+.ftr-card{background:rgba(255,255,255,.05);color:#fff;border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:22px 22px 24px}
+.ftr-card-title{margin:0 0 15px;font-size:17px;font-weight:600;color:#fff}
+.ftr-form{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-pill);padding:5px 5px 5px 18px}
+.ftr-form input{flex:1;min-width:0;border:0;outline:none;background:transparent;font:inherit;font-size:14.5px;color:#fff}
+.ftr-form input::placeholder{color:rgba(255,255,255,.45)}
+.ftr-form button{border:0;cursor:pointer;background:#fff;color:#121212;font:inherit;font-size:14.5px;font-weight:600;padding:11px 26px;border-radius:var(--radius-pill);transition:background .2s ease,transform .15s ease}
+.ftr-form button:hover{background:rgba(255,255,255,.85)}
+.ftr-form button:active{transform:scale(.96)}
+.ftr-follow{display:flex;align-items:center;justify-content:space-between;gap:16px;background:rgba(255,255,255,.05);color:#fff;border:1px solid rgba(255,255,255,.09);border-radius:var(--radius-pill);padding:13px 16px 13px 24px}
+.ftr-follow-label{font-size:16px;font-weight:600;color:#fff}
+.ftr-social{display:flex;gap:6px}
+.ftr-social a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:transparent;color:rgba(255,255,255,.7);transition:background .2s ease,color .2s ease}
+.ftr-social a:hover{background:rgba(255,255,255,.12);color:#fff}
+.ftr-social svg{width:19px;height:19px;display:block}
+.ftr-word-wrap{margin:58px 0 30px}
+.ftr-word{display:block;width:100%;height:auto}
+.ftr-word text{font-family:ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-weight:700;font-size:152px;letter-spacing:-.04em;fill:#fff}
+.ftr-bottom{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:13.5px;color:rgba(255,255,255,.55)}
+.ftr-legal{display:flex;gap:28px}
+.ftr-legal a{color:rgba(255,255,255,.55);text-decoration:none;transition:color .2s ease}
+.ftr-legal a:hover{color:#fff}
+@media (max-width:900px){
+.ftr-top{flex-direction:column;gap:36px}
+.ftr-side{width:100%}
+.ftr-cols{gap:40px}
+.ftr-word-wrap{margin:44px 0 26px}
+}
+@media (max-width:560px){
+.ftr{padding:48px 18px 28px}
+.ftr-cols{gap:28px}
+.ftr-col{min-width:118px}
+.ftr-form{padding-left:14px}
+.ftr-form button{padding:10px 20px}
+.ftr-follow{padding-left:20px}
+}
+</style>
 </head>
 <body>
   <header class="co-header">
@@ -175,6 +225,60 @@
     </div>
     <div class="co-summary" id="co-summary"></div>
   </main>
+<footer class="ftr">
+  <div class="ftr-inner">
+    <div class="ftr-top">
+      <div class="ftr-cols">
+        <div class="ftr-col">
+          <p class="ftr-col-title">Main Menu</p>
+          <a href="/">Home</a>
+          <a href="/collections/new-drops">New Drops</a>
+          <a href="/collections/all">All Posters</a>
+          <a href="/collections/">Collections</a>
+        </div>
+        <div class="ftr-col">
+          <p class="ftr-col-title">Featured Links</p>
+          <a href="/privacy/">Privacy Policy</a>
+          <a href="/terms/">Terms &amp; Conditions</a>
+          <a href="/blog/">Blog</a>
+        </div>
+        <div class="ftr-col">
+          <p class="ftr-col-title">Footer Menu</p>
+          <a href="/search/">Search</a>
+        </div>
+      </div>
+      <div class="ftr-side">
+        <div class="ftr-card">
+          <p class="ftr-card-title">Sign up for new drops</p>
+          <div class="ftr-form">
+            <input type="email" placeholder="Email" aria-label="Email">
+            <button type="button">Join</button>
+          </div>
+        </div>
+        <div class="ftr-follow">
+          <span class="ftr-follow-label">Follow us</span>
+          <div class="ftr-social">
+            <a href="https://www.instagram.com/infinityframesae/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://www.tiktok.com/@infinityframesae" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+            <a href="https://wa.me/971503909766" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ftr-word-wrap">
+      <svg class="ftr-word" viewBox="0 0 1000 169" role="img" aria-label="Infinity Frames">
+        <text x="500" y="124" text-anchor="middle" textLength="980" lengthAdjust="spacingAndGlyphs">Infinity Frames</text>
+      </svg>
+    </div>
+    <div class="ftr-bottom">
+      <span>&copy; 2026, INFINITY FRAMES</span>
+      <div class="ftr-legal">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-app.js";
     import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js";
@@ -187,6 +291,14 @@
     const auth = getAuth(app);
 
     let cart = JSON.parse(localStorage.getItem('if_cart') || '[]');
+    // Security: cart is client-controlled (localStorage) — never trust qty/price from it.
+    cart = (Array.isArray(cart) ? cart : []).filter(i => i && typeof i === 'object')
+      .map(i => Object.assign({}, i, {
+        qty: Math.min(99, Math.max(1, Math.floor(Number(i.qty) || 1))),
+        price: Math.max(0, Number(i.price) || 0),
+        name: String(i.name || ''), id: String(i.id || ''), key: String(i.key || '')
+      }))
+      .filter(i => i.name && i.price > 0);
     if (!cart.length) window.location.href = '/';
     let currentUser = null;
 
@@ -303,14 +415,24 @@
         const total = subtotal + shipping;
         const items = cart.map(i => ({ id: i.id, name: i.name, size: i.size, frame: i.frame, price: i.price, qty: i.qty, image: i.image }));
 
-        const orderData = {
-          email, firstName: fname, lastName: lname, address, city, emirate, phone,
-          items, subtotal, shipping, total,
-          status: 'pending',
-          createdAt: new Date().toISOString()
-        };
-        if (currentUser) orderData.userEmail = currentUser.email;
-        await addDoc(collection(db, 'orders'), orderData);
+        // Order-history record: Firestore rules require request.auth.uid == userId,
+        // so only signed-in users write it — guests still order via WhatsApp below.
+        if (currentUser) {
+          try {
+            const orderData = {
+              email, firstName: fname, lastName: lname, address, city, emirate, phone,
+              items, subtotal, shipping, total,
+              status: 'pending',
+              userId: currentUser.uid,
+              userEmail: currentUser.email,
+              createdAt: new Date().toISOString()
+            };
+            await addDoc(collection(db, 'orders'), orderData);
+          } catch (recordErr) {
+            // Best-effort history — never block the actual order (WhatsApp).
+            console.error('Order record failed (order still sent via WhatsApp):', recordErr);
+          }
+        }
 
         if (document.getElementById('co-save').checked && currentUser) {
           try {
@@ -337,7 +459,8 @@
 
         localStorage.removeItem('if_cart');
         window.open('https://wa.me/' + WA_NUMBER + '?text=' + msg, '_blank');
-        window.location.href = '/account/orders/';
+        // Signed-in users get their order history; guests go home (orders page requires auth).
+        window.location.href = currentUser ? '/account/orders/' : '/';
       } catch (err) {
         console.error('Order error:', err);
         btn.textContent = 'Pay now';
@@ -345,6 +468,8 @@
         showError('Something went wrong. Please try again.');
       }
     }
+    // inline onclick="placeOrder()" resolves against window — module scope is invisible to it
+    window.placeOrder = placeOrder;
 
     onAuthStateChanged(auth, async (user) => {
       currentUser = user;

@@ -9,26 +9,84 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=25">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:ital,wght@0,200..900;1,200..900&family=Montserrat:wght@200;400;500;600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css?v=29">
 <title>Page Not Found | Infinity Frames</title>
-<meta name="description" content="The page you're looking for doesn't exist. Browse our premium framed posters or return to the Infinity Frames homepage.">
+<meta name="description" content="The page you're looking for doesn't exist. Browse our premium framed posters or head back to the Infinity Frames homepage.">
 <meta name="robots" content="noindex,nofollow">
 <meta property="og:title" content="Page Not Found | Infinity Frames">
 <meta property="og:description" content="The page you're looking for doesn't exist.">
-<meta property="og:type" content="website">
+<meta property="og:locale" content="en_AE">
+  <meta property="og:type" content="website">
 <meta property="og:image" content="https://infinityframes.store/assets/images/og-default.jpg">
 <style>
-  .error-page{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:70vh;text-align:center;padding:80px 20px}
-  .error-code{font-family:var(--font-heading);font-size:clamp(6rem,15vw,12rem);font-weight:400;color:var(--color-primary);line-height:1;letter-spacing:-.04em}
-  .error-title{font-family:var(--font-body);font-size:1.4rem;font-weight:500;color:#121212;margin:16px 0 8px}
-  .error-text{font-family:var(--font-body);font-size:.95rem;color:#6b6b6b;max-width:400px;margin:0 auto 32px;line-height:1.6}
-  .error-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border:1px solid #121212;background:transparent;color:#121212;font-family:var(--font-body);font-size:.88rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;transition:all .25s}
-  .error-btn:hover{background:#121212;color:#fff}
+  .error-page{padding:0;background:#C8CED6;display:block;min-height:auto}
+  .err-hero{display:block;line-height:0}
+  .err-hero svg{display:block;width:100%;height:auto}
+  .err-mobile{display:none}
+  @media (max-width:760px){
+    .err-hero{display:none}
+    .err-mobile{display:block;text-align:center;padding:58px 22px 76px;background:radial-gradient(760px 460px at 50% 18%,#fff,#f3f4f6 66%,#e3e6eb)}
+    .err-m-kicker{font-family:var(--font-body);font-size:.7rem;font-weight:600;letter-spacing:.42em;text-indent:.42em;color:#71717A;margin:0 0 30px;text-transform:uppercase}
+    .err-m-code{font-family:var(--font-body);font-weight:900;font-size:clamp(5.5rem,32vw,9rem);line-height:.9;color:#111;margin:0}
+    .err-m-sub{font-family:var(--font-body);font-weight:500;font-size:1rem;letter-spacing:.4em;text-indent:.4em;color:#18181B;margin:16px 0 28px;text-transform:uppercase}
+    .err-m-text{font-family:var(--font-body);font-size:.98rem;color:#52525B;line-height:1.6;max-width:320px;margin:0 auto 32px}
+    .err-m-btn{display:inline-flex;align-items:center;gap:12px;background:rgba(255,255,255,.85);color:#18181B;border:1.6px solid #18181B;border-radius:var(--radius-pill);padding:14px 30px;font-family:var(--font-body);font-size:.95rem;font-weight:500;text-decoration:none;transition:background .25s ease,color .25s ease}
+    .err-m-btn:hover{background:#09090B;color:#fff}
+    .err-m-btn svg{width:15px;height:15px}
+  }
 </style>
 
 <!-- Google Analytics -->
-
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4YL1GQRSX6"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4YL1GQRSX6");</script>
+<style>
+/* ===== Fathom-style footer - home page only (design proposal) ===== */
+.ftr{background:var(--color-footer);color:#fff;padding:64px 24px 34px;font-family:var(--font-body)}
+.ftr-inner{max-width:1180px;margin:0 auto}
+.ftr-top{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap}
+.ftr-cols{display:flex;gap:64px;flex-wrap:wrap}
+.ftr-col{display:flex;flex-direction:column;min-width:152px}
+.ftr-col-title{margin:0 0 14px;font-size:1rem;letter-spacing:.01em;text-transform:uppercase;font-weight:600;color:#fff}
+.ftr-col a{color:rgba(255,255,255,.75);text-decoration:none;font-size:1rem;font-weight:300;letter-spacing:.02em;text-transform:uppercase;padding:5px 0;transition:color .15s ease}
+.ftr-col a:hover{color:#fff}
+.ftr-side{display:flex;flex-direction:column;gap:14px;width:336px;max-width:100%}
+.ftr-card{background:rgba(255,255,255,.05);color:#fff;border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:22px 22px 24px}
+.ftr-card-title{margin:0 0 15px;font-size:17px;font-weight:600;color:#fff}
+.ftr-form{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-pill);padding:5px 5px 5px 18px}
+.ftr-form input{flex:1;min-width:0;border:0;outline:none;background:transparent;font:inherit;font-size:14.5px;color:#fff}
+.ftr-form input::placeholder{color:rgba(255,255,255,.45)}
+.ftr-form button{border:0;cursor:pointer;background:#fff;color:#121212;font:inherit;font-size:14.5px;font-weight:600;padding:11px 26px;border-radius:var(--radius-pill);transition:background .2s ease,transform .15s ease}
+.ftr-form button:hover{background:rgba(255,255,255,.85)}
+.ftr-form button:active{transform:scale(.96)}
+.ftr-follow{display:flex;align-items:center;justify-content:space-between;gap:16px;background:rgba(255,255,255,.05);color:#fff;border:1px solid rgba(255,255,255,.09);border-radius:var(--radius-pill);padding:13px 16px 13px 24px}
+.ftr-follow-label{font-size:16px;font-weight:600;color:#fff}
+.ftr-social{display:flex;gap:6px}
+.ftr-social a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:transparent;color:rgba(255,255,255,.7);transition:background .2s ease,color .2s ease}
+.ftr-social a:hover{background:rgba(255,255,255,.12);color:#fff}
+.ftr-social svg{width:19px;height:19px;display:block}
+.ftr-word-wrap{margin:58px 0 30px}
+.ftr-word{display:block;width:100%;height:auto}
+.ftr-word text{font-family:ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-weight:700;font-size:152px;letter-spacing:-.04em;fill:#fff}
+.ftr-bottom{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:13.5px;color:rgba(255,255,255,.55)}
+.ftr-legal{display:flex;gap:28px}
+.ftr-legal a{color:rgba(255,255,255,.55);text-decoration:none;transition:color .2s ease}
+.ftr-legal a:hover{color:#fff}
+@media (max-width:900px){
+.ftr-top{flex-direction:column;gap:36px}
+.ftr-side{width:100%}
+.ftr-cols{gap:40px}
+.ftr-word-wrap{margin:44px 0 26px}
+}
+@media (max-width:560px){
+.ftr{padding:48px 18px 28px}
+.ftr-cols{gap:28px}
+.ftr-col{min-width:118px}
+.ftr-form{padding-left:14px}
+.ftr-form button{padding:10px 20px}
+.ftr-follow{padding-left:20px}
+}
+</style>
 </head>
 <body><div class="header-wrap">
   <header class="header">
@@ -37,11 +95,11 @@
       <a href="/">Home</a>
       <a href="/collections/all">ALL POSTERS</a>
       <a href="/collections/new-drops">New Drops</a>
+      <a href="/blog/">Blog</a>
       <div class="nav-collections-wrap" id="nav-collections">
         <span class="nav-collections-trigger" onclick="this.parentElement.classList.toggle('open')">Collections <svg width="10" height="6" viewBox="0 0 10 6" fill="none" style="margin-left:4px;vertical-align:middle"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         <div class="collections-dropdown" id="collections-dropdown"></div>
       </div>
-
 
     </nav>
       <div class="header-icons">
@@ -72,13 +130,12 @@
     </header>
   </div>
 
-
-
 <nav class="mobile-menu" id="mobile-menu">
 
   <a href="/">Home</a>
   <a href="/collections/new-drops">New Drops</a>
   <a href="/collections/all">All Posters</a>
+  <a href="/blog/">Blog</a>
   <div class="menu-collections-trigger" onclick="document.getElementById('mobile-menu').classList.remove('open');document.getElementById('mobile-collections-page').classList.add('open')">Collections <svg class="menu-collections-arrow" viewBox="0 0 14 10" width="14" height="10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg></div>
   <a href="https://wa.me/971503909766" target="_blank">Contact Us</a>
   <a href="/account/" class="mobile-menu-login"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-account" viewBox="0 0 18 19"><path fill="currentColor" fill-rule="evenodd" d="M6 4.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-4a4 4 0 1 0 0 8 4 4 0 0 0 0-8m5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15M9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35" clip-rule="evenodd"></path></svg> Log in</a>
@@ -92,58 +149,243 @@
   <a href="/collections/music">Music</a>
   <a href="/collections/islamic-quotes">Islamic Quotes</a>
   <a href="/collections/limited-pieces">Limited Pieces</a>
-  <a href="/collections/custom-made">Custom Made</a>
   <a href="https://wa.me/971503909766" target="_blank">Customize Yours</a>
 </nav>
 
 <main class="error-page">
-  <div class="error-code">404</div>
-  <h1 class="error-title">Page not found</h1>
-  <p class="error-text">The page you're looking for doesn't exist or has been moved. Let's get you back on track.</p>
-  <a href="/" class="error-btn">Back to Home</a>
+
+  <div class="err-hero">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="404 — Page not found">
+  <defs>
+    <style>
+      .font-gallery { font-family: 'Montserrat', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif; }
+      .cta-btn rect, .cta-btn text, .cta-btn path { transition: all 0.25s ease; }
+      .cta-btn:hover rect { fill: #09090B; fill-opacity: 1; }
+      .cta-btn:hover text { fill: #FFFFFF; }
+      .cta-btn:hover path { stroke: #FFFFFF; transform: translateX(4px); }
+    </style>
+
+    <radialGradient id="galleryWallGrad" cx="56%" cy="28%" r="78%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F3F4F6" />
+      <stop offset="85%" stop-color="#E3E6EB" />
+      <stop offset="100%" stop-color="#C8CED6" />
+    </radialGradient>
+
+    <linearGradient id="spotlightConeGrad" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="studioFloorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D1D6DD" />
+      <stop offset="16%" stop-color="#ECEEF2" />
+      <stop offset="55%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#C9D0D8" />
+    </linearGradient>
+
+    <linearGradient id="horizonShadowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="frameTopGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3F424A" />
+      <stop offset="50%" stop-color="#202226" />
+      <stop offset="100%" stop-color="#0E0F11" />
+    </linearGradient>
+
+    <linearGradient id="frameLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#32353B" />
+      <stop offset="60%" stop-color="#17181C" />
+      <stop offset="100%" stop-color="#0A0B0D" />
+    </linearGradient>
+
+    <linearGradient id="frameRightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#202227" />
+      <stop offset="50%" stop-color="#101114" />
+      <stop offset="100%" stop-color="#060607" />
+    </linearGradient>
+
+    <linearGradient id="wallFrameLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D1D5DB" />
+      <stop offset="50%" stop-color="#9CA3AF" />
+      <stop offset="100%" stop-color="#6B7280" />
+    </linearGradient>
+
+    <linearGradient id="museumMatGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#E2E5EA" />
+      <stop offset="30%" stop-color="#FFFFFF" />
+      <stop offset="76%" stop-color="#F4F5F7" />
+      <stop offset="100%" stop-color="#DFE3E8" />
+    </linearGradient>
+
+    <linearGradient id="glassGlareGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58" />
+      <stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="softCastShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+
+    <filter id="tightContactShadow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" />
+    </filter>
+
+    <linearGradient id="reflectionFadeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <mask id="floorReflectionMask">
+      <rect x="680" y="534" width="460" height="141" fill="url(#reflectionFadeGrad)" />
+    </mask>
+
+    <g id="gallery-frame-hero">
+      <polygon points="1092,118 1112,125 1056,539 1038,534" fill="#070708" />
+      <polygon points="818,140 1092,118 1112,125 838,147" fill="#3F424A" />
+      <line x1="1092" y1="118" x2="1038" y2="534" stroke="#6B7280" stroke-width="1.3" />
+      <polygon points="818,140 1092,118 1072,140 834,158" fill="url(#frameTopGrad)" />
+      <polygon points="818,140 834,158 758,516 738,534" fill="url(#frameLeftGrad)" />
+      <polygon points="1092,118 1038,534 1022,518 1072,140" fill="url(#frameRightGrad)" />
+      <polygon points="738,534 758,516 1022,518 1038,534" fill="#141518" />
+      <g stroke="#050506" stroke-width="1" stroke-opacity="0.85">
+        <line x1="818" y1="140" x2="834" y2="158" />
+        <line x1="1092" y1="118" x2="1072" y2="140" />
+        <line x1="738" y1="534" x2="758" y2="516" />
+        <line x1="1038" y1="534" x2="1022" y2="518" />
+      </g>
+      <polygon points="834,158 1072,140 1022,518 758,516" fill="#C4C9D0" />
+      <polygon points="839,163 1067,145 1017,513 763,511" fill="url(#museumMatGrad)" />
+      <polygon points="839,163 1067,145 1061,167 854,184 783,511 763,511" fill="#000000" fill-opacity="0.11" />
+      <polygon points="856,182 1048,166 1001,495 784,493" fill="none" stroke="#CBD5E1" stroke-width="0.9" />
+
+      <!-- Fixed Ultra-Thin Centered Wordmark Inside Matboard -->
+      <g transform="translate(916, 332) skewX(-7.5) rotate(-1.8)">
+        <text x="0" y="4" text-anchor="middle" fill="#18181B" class="font-gallery" font-size="11" font-weight="200" letter-spacing="3.2">INFINITY&#160;&#160;FRAMES</text>
+      </g>
+
+      <polygon points="839,163 978,152 872,512 763,511" fill="url(#glassGlareGrad)" />
+    </g>
+  </defs>
+
+  <rect width="1200" height="534" fill="url(#galleryWallGrad)" />
+  <polygon points="620,0 1180,0 1200,534 520,534" fill="url(#spotlightConeGrad)" />
+
+  <rect y="534" width="1200" height="141" fill="url(#studioFloorGrad)" />
+  <rect y="529" width="1200" height="5" fill="#18181B" fill-opacity="0.08" />
+  <rect y="534" width="1200" height="16" fill="url(#horizonShadowGrad)" />
+  <line x1="0" y1="534" x2="1200" y2="534" stroke="#B0B7C0" stroke-width="1.2" />
+
+  <g fill="none" stroke="#000000" stroke-width="26" stroke-opacity="0.08" filter="url(#softCastShadow)" transform="translate(-16, 22)">
+    <rect x="975" y="-65" width="295" height="295" transform="rotate(14 1122 82)" />
+    <rect x="752" y="65" width="295" height="295" transform="rotate(14 899 212)" />
+  </g>
+  <g transform="rotate(14 1122 82)">
+    <rect x="975" y="-65" width="295" height="295" fill="none" stroke="url(#wallFrameLight)" stroke-width="26" />
+    <rect x="988" y="-52" width="269" height="269" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-opacity="0.75" />
+  </g>
+  <g transform="rotate(14 899 212)">
+    <rect x="752" y="65" width="295" height="295" fill="none" stroke="url(#wallFrameLight)" stroke-width="26" />
+    <rect x="765" y="78" width="269" height="269" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-opacity="0.75" />
+  </g>
+
+  <polygon points="710,534 1055,534 1135,556 765,552" fill="#000000" fill-opacity="0.16" filter="url(#softCastShadow)" />
+  <polygon points="736,533 1044,534 1060,540 732,539" fill="#000000" fill-opacity="0.45" filter="url(#tightContactShadow)" />
+
+  <g mask="url(#floorReflectionMask)">
+    <use href="#gallery-frame-hero" transform="translate(0, 1068) scale(1, -1)" />
+  </g>
+
+  <use href="#gallery-frame-hero" />
+
+  <g transform="translate(382, 84) scale(0.75)" text-anchor="middle" class="font-gallery">
+    <text x="0" y="166" fill="#71717A" font-size="14.5" font-weight="600" letter-spacing="8">EXHIBITION&#160;&#160;ERROR</text>
+    <text x="0" y="324" fill="#111111" font-size="180" font-weight="900" letter-spacing="6" transform="scale(1.12, 0.94)">404</text>
+    <text x="0" y="366" fill="#18181B" font-size="24" font-weight="500" letter-spacing="11.5">PAGE NOT FOUND</text>
+    <text x="0" y="418" fill="#52525B" font-size="16" font-weight="400">The page you're looking for</text>
+    <text x="0" y="442" fill="#52525B" font-size="16" font-weight="400">might have been moved, deleted, or never existed.</text>
+    <a href="/">
+      <g class="cta-btn" transform="translate(-108, 476)" cursor="pointer">
+        <rect x="0" y="0" width="216" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.85" stroke="#18181B" stroke-width="1.6" />
+        <text x="94" y="28" text-anchor="middle" fill="#18181B" font-size="15.5" font-weight="500">Go Back Home</text>
+        <path d="M 164,23 L 178,23 M 173,18 L 178,23 L 173,28" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </a>
+  </g>
+</svg>
+  </div>
+
+  <div class="err-mobile">
+    <p class="err-m-kicker">Exhibition Error</p>
+    <p class="err-m-code">404</p>
+    <p class="err-m-sub">Page Not Found</p>
+    <p class="err-m-text">The page you're looking for might have been moved, deleted, or never existed.</p>
+    <a class="err-m-btn" href="/">Go Back Home
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg>
+    </a>
+  </div>
+
 </main>
 
-<footer class="footer">
-    <div class="footer-inner">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <img src="/assets/images/nav23.svg" alt="Infinity Frames" width="150" height="40">
+<footer class="ftr">
+  <div class="ftr-inner">
+    <div class="ftr-top">
+      <div class="ftr-cols">
+        <div class="ftr-col">
+          <p class="ftr-col-title">Main Menu</p>
+          <a href="/">Home</a>
+          <a href="/collections/new-drops">New Drops</a>
+          <a href="/collections/all">All Posters</a>
+          <a href="/collections/">Collections</a>
         </div>
-        <div class="footer-columns">
-          <div class="footer-col">
-            <p>Main Menu</p>
-            <a href="/">Home</a>
-            <a href="/collections/new-drops">New Drops</a>
-            <a href="/collections/all">All Posters</a>
-            <a href="#">Collections</a>
-          </div>
-          <div class="footer-col">
-            <p>Featured Links</p>
-            <a href="/privacy/">Privacy Policy</a>
-            <a href="/terms/">Terms & Conditions</a>
-          </div>
-          <div class="footer-col">
-            <p>Footer Menu</p>
-            <a href="/search/">Search</a>
-          </div>
-          <div class="footer-col">
-            <p>Let's be social</p>
-            <div class="footer-social">
-              <a href="https://instagram.com" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
-              <a href="https://wa.me/971503909766" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-            </div>
-          </div>
+        <div class="ftr-col">
+          <p class="ftr-col-title">Featured Links</p>
+          <a href="/privacy/">Privacy Policy</a>
+          <a href="/terms/">Terms &amp; Conditions</a>
+          <a href="/blog/">Blog</a>
+        </div>
+        <div class="ftr-col">
+          <p class="ftr-col-title">Footer Menu</p>
+          <a href="/search/">Search</a>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span>&copy; 2023, INFINITY FRAMES</span>
-        <div class="footer-newsletter">
-          <input type="email" placeholder="Email">
-          <button type="button">Join</button>
+      <div class="ftr-side">
+        <div class="ftr-card">
+          <p class="ftr-card-title">Sign up for new drops</p>
+          <div class="ftr-form">
+            <input type="email" placeholder="Email" aria-label="Email">
+            <button type="button">Join</button>
+          </div>
+        </div>
+        <div class="ftr-follow">
+          <span class="ftr-follow-label">Follow us</span>
+          <div class="ftr-social">
+            <a href="https://www.instagram.com/infinityframesae/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://www.tiktok.com/@infinityframesae" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+            <a href="https://wa.me/971503909766" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+          </div>
         </div>
       </div>
     </div>
-  </footer>
+    <div class="ftr-word-wrap">
+      <svg class="ftr-word" viewBox="0 0 1000 169" role="img" aria-label="Infinity Frames">
+        <text x="500" y="124" text-anchor="middle" textLength="980" lengthAdjust="spacingAndGlyphs">Infinity Frames</text>
+      </svg>
+    </div>
+    <div class="ftr-bottom">
+      <span>&copy; 2026, INFINITY FRAMES</span>
+      <div class="ftr-legal">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
 
 <div class="cart-overlay" id="cart-overlay"></div>
 <aside class="cart-sidebar" id="cart-sidebar">
@@ -157,7 +399,7 @@
 </aside>
 <div class="toast" id="toast"></div>
 
-<script src="/assets/js/app.js?v=9"></script>
+<script src="/assets/js/app.js?v=11"></script>
 <script>
   document.getElementById('hamburger').addEventListener('click', () => {
     const menu = document.getElementById('mobile-menu');
@@ -175,9 +417,6 @@
     document.getElementById('collections-dropdown').innerHTML = Store.renderCollectionDropdown();
   });
 </script>
-
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4YL1GQRSX6");</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4YL1GQRSX6"></script>
 
   <a href="https://wa.me/971503909766" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
     <span class="whatsapp-ring whatsapp-ring-1"></span>

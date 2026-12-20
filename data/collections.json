@@ -6,7 +6,7 @@
     { "id": "f1", "name": "F1", "description": "Formula 1 racing posters and prints.", "image": "Metal-frame-200.webp" },
     { "id": "music", "name": "Music", "description": "Iconic music-inspired posters and prints.", "image": "Metal-frame-200.webp" },
     { "id": "islamic-quotes", "name": "Islamic Quotes", "description": "Beautiful Islamic calligraphy and quotes.", "image": "Metal-frame-200.webp" },
-    { "id": "limited-pieces", "name": "Limited Pieces", "description": "Exclusive limited edition artwork.", "image": "Metal-frame-200.webp" },
-    { "id": "custom-made", "name": "Custom Made", "description": "Get a custom piece made just for you.", "image": "Metal-frame-200.webp" }
+    { "id": "sheikhs", "name": "Sheikhs", "description": "Tribute posters honoring UAE leaders.", "image": "Metal-frame-200.webp" },
+    { "id": "limited-pieces", "name": "Limited Pieces", "description": "Exclusive limited edition artwork.", "image": "Metal-frame-200.webp" }
   ]
 }

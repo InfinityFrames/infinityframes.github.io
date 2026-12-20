@@ -2,260 +2,231 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://infinityframes.store/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/collections/</loc>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/about/</loc>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/contact/</loc>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/privacy/</loc>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/terms/</loc>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/collections/all/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/collections/new-drops/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/collections/sports/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/collections/cars/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/collections/f1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/collections/music/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/collections/islamic-quotes/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+<loc>https://infinityframes.store/collections/sheikhs/</loc>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/collections/limited-pieces/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://infinityframes.store/collections/custom-made/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/ferrari-812-gts/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://infinityframes.store/products/lotus-emira-1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/lotus-emira/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/ferrari-308-gts/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/rolls-royce-spirit-of-ecstasy/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/what-if-it-all-works-out/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/he-knows-what-lies-in-hearts/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/neymar-jr/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/ronaldo-calma/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/messi-goat/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/ronaldo-manutd/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/ronaldo-goat-shadow/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/audi-sport-f1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/cadillac-f1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/ferrari-f1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/mclaren-f1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/mercedes-f1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/redbull-racing-f1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/uae-air-force/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/sheikh-mohammed-jets/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/sheikh-mohammed-portrait/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/sheikh-zayed/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/sheikh-mohammed-office/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/aston-martin-f1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/haas-f1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/williams-f1/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/zidane/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/vini-jr/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/ronaldinho/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/messi-profile/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/mbappe/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/leao/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://infinityframes.store/products/cr7-portugal/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/products/travis-scott-astroworld/</loc>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/blog/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/blog/poster-size-guide-small-apartments/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/blog/wall-art-small-dubai-apartments/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/blog/frame-posters-dubai-humidity/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/blog/buy-car-f1-posters-uae/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/blog/islamic-calligraphy-wall-art/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/products/mercedes-amg-gtr/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/products/mercedes-amg-g63/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/products/nissan-patrol-2026/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://infinityframes.store/products/porsche-911-gt3/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="nsky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#080b12"/>
+      <stop offset=".7" stop-color="#131a26"/>
+      <stop offset="1" stop-color="#1c2430"/>
+    </linearGradient>
+    <radialGradient id="mglow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f7dd93" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#f7dd93" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0d98a" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f0d98a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="b20" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="b8" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="b3" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="b14" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#nsky2)"/>
+  <!-- stars (soft twinkle) -->
+  <g fill="#e9e4d4" filter="url(#b3)">
+    <circle cx="70" cy="70" r="2.4"/><circle cx="150" cy="130" r="1.8"/><circle cx="230" cy="60" r="2.2"/>
+    <circle cx="320" cy="110" r="1.6"/><circle cx="410" cy="50" r="2.4"/><circle cx="500" cy="120" r="1.8"/>
+    <circle cx="590" cy="70" r="2.2"/><circle cx="670" cy="140" r="1.6"/><circle cx="740" cy="60" r="2.4"/>
+    <circle cx="110" cy="200" r="1.6"/><circle cx="300" cy="180" r="1.8"/><circle cx="560" cy="190" r="1.6"/>
+    <circle cx="690" cy="220" r="2"/><circle cx="450" cy="160" r="1.6"/><circle cx="200" cy="240" r="1.6"/>
+  </g>
+  <!-- crescent moon with layered glow -->
+  <g transform="translate(628,120)">
+    <circle cx="0" cy="0" r="86" fill="url(#mglow)" opacity=".55" filter="url(#b14)"/>
+    <circle cx="0" cy="0" r="58" fill="url(#mglow)"/>
+    <path d="M14 -50 A50 50 0 1 0 14 50 A40 40 0 1 1 14 -50 Z" fill="#f3d98a"/>
+  </g>
+  <!-- warm halo behind the dome (depth) -->
+  <ellipse cx="400" cy="300" rx="260" ry="150" fill="#f0d98a" opacity=".1" filter="url(#b20)"/>
+  <!-- distant silhouette band (defocused) -->
+  <g fill="#0c1018" filter="url(#b3)">
+    <rect x="0" y="330" width="800" height="80"/>
+  </g>
+  <!-- main mosque (crisp) -->
+  <g fill="#0a0e15">
+    <rect x="230" y="356" width="340" height="120"/>
+    <path d="M400 176 C468 176 516 226 516 288 C516 316 500 340 400 340 C300 340 284 316 284 288 C284 226 332 176 400 176 Z"/>
+    <path d="M400 148 v-30 M400 118 a10 10 0 1 0 .1 0" stroke="#0a0e15" stroke-width="7" fill="none"/>
+    <path d="M400 132 a16 16 0 0 1 14 -10 a18 18 0 0 1 -14 22 a14 14 0 0 0 12 -8" fill="#0a0e15"/>
+    <path d="M262 306 C286 306 304 324 304 348 L220 348 C220 324 238 306 262 306 Z"/>
+    <path d="M538 306 C562 306 580 324 580 348 L496 348 C496 324 514 306 538 306 Z"/>
+    <rect x="140" y="196" width="34" height="280" rx="16"/>
+    <path d="M157 158 C176 176 178 196 157 200 C136 196 138 176 157 158 Z"/>
+    <rect x="146" y="240" width="22" height="10" fill="#f0d98a" opacity=".85"/>
+    <rect x="626" y="196" width="34" height="280" rx="16"/>
+    <path d="M643 158 C662 176 664 196 643 200 C622 196 624 176 643 158 Z"/>
+    <rect x="632" y="240" width="22" height="10" fill="#f0d98a" opacity=".85"/>
+  </g>
+  <!-- glowing entrance -->
+  <path d="M400 386 C428 386 444 406 444 436 L444 476 L356 476 L356 436 C356 406 372 386 400 386 Z" fill="url(#warm)"/>
+  <path d="M400 396 C422 396 434 412 434 436 L434 472 L366 472 L366 436 C366 412 378 396 400 396 Z" fill="#f0d98a" opacity=".9"/>
+  <!-- soft glow spill from the entrance -->
+  <ellipse cx="400" cy="470" rx="90" ry="46" fill="#f0d98a" opacity=".25" filter="url(#b14)"/>
+  <!-- lit windows -->
+  <g fill="#f0d98a" opacity=".8">
+    <path d="M286 396 C296 396 302 406 302 418 L302 444 L270 444 L270 418 C270 406 276 396 286 396 Z"/>
+    <path d="M514 396 C524 396 530 406 530 418 L530 444 L498 444 L498 418 C498 406 504 396 514 396 Z"/>
+    <rect x="147" y="300" width="20" height="16" rx="7"/>
+    <rect x="633" y="300" width="20" height="16" rx="7"/>
+    <rect x="147" y="344" width="20" height="16" rx="7"/>
+    <rect x="633" y="344" width="20" height="16" rx="7"/>
+  </g>
+  <!-- window glow halos -->
+  <g fill="#f0d98a" opacity=".5" filter="url(#b8)">
+    <circle cx="286" cy="424" r="26"/><circle cx="514" cy="424" r="26"/>
+    <circle cx="157" cy="316" r="18"/><circle cx="643" cy="316" r="18"/>
+  </g>
+  <!-- ground -->
+  <rect x="0" y="476" width="800" height="124" fill="#0c1016"/>
+  <!-- soft reflections -->
+  <g fill="#f0d98a" opacity=".2" filter="url(#b8)">
+    <path d="M366 480 h68 l-14 80 h-40 Z"/>
+    <path d="M140 480 h40 l-10 56 h-22 Z"/>
+    <path d="M620 480 h40 l-10 56 h-22 Z"/>
+  </g>
+  <!-- geometric pattern band -->
+  <g stroke="#b8860b" stroke-width="2" fill="none" opacity=".55">
+    <g transform="translate(400,556)">
+      <path d="M0 -22 L6 -8 L21 -8 L9 2 L14 17 L0 8 L-14 17 L-9 2 L-21 -8 L-6 -8 Z"/>
+    </g>
+    <g transform="translate(310,556) scale(.62)">
+      <path d="M0 -22 L6 -8 L21 -8 L9 2 L14 17 L0 8 L-14 17 L-9 2 L-21 -8 L-6 -8 Z"/>
+    </g>
+    <g transform="translate(490,556) scale(.62)">
+      <path d="M0 -22 L6 -8 L21 -8 L9 2 L14 17 L0 8 L-14 17 L-9 2 L-21 -8 L-6 -8 Z"/>
+    </g>
+    <g transform="translate(230,556) scale(.5)">
+      <path d="M0 -22 L6 -8 L21 -8 L9 2 L14 17 L0 8 L-14 17 L-9 2 L-21 -8 L-6 -8 Z"/>
+    </g>
+    <g transform="translate(570,556) scale(.5)">
+      <path d="M0 -22 L6 -8 L21 -8 L9 2 L14 17 L0 8 L-14 17 L-9 2 L-21 -8 L-6 -8 Z"/>
+    </g>
+    <path d="M0 528 H800" opacity=".35"/>
+  </g>
+</svg>

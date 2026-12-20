@@ -1,0 +1,15 @@
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+
+# dev / agent tooling - not part of the site
+.claude/
+.opencode/
+claude-seo/
+build-blog.js
+build-collections.js
+build-products.js
+TODO-after-buying-domain.md

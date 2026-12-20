@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0f0b"/>
+      <stop offset=".6" stop-color="#141b16"/>
+      <stop offset="1" stop-color="#232c25"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf3d0" stop-opacity=".65"/>
+      <stop offset=".55" stop-color="#f6e7b4" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#f6e7b4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fffdf2"/>
+      <stop offset=".35" stop-color="#fdf3c8" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#f3d98a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pitch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#315437"/>
+      <stop offset="1" stop-color="#142418"/>
+    </linearGradient>
+    <filter id="b20" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="b8" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="b3" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="b14" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <!-- warm horizon haze -->
+  <ellipse cx="400" cy="300" rx="440" ry="130" fill="#f6e7b4" opacity=".07" filter="url(#b20)"/>
+  <!-- stands (soft, defocused background) -->
+  <g filter="url(#b3)">
+    <path d="M0 262 Q400 178 800 262 L800 372 Q400 300 0 372 Z" fill="#161b17"/>
+    <path d="M0 262 Q400 178 800 262 L800 286 Q400 210 0 286 Z" fill="#1d231e"/>
+    <g fill="#e9dcae" opacity=".75">
+      <circle cx="90" cy="278" r="2.4"/><circle cx="150" cy="262" r="2.4"/><circle cx="210" cy="249" r="2.4"/>
+      <circle cx="270" cy="239" r="2.4"/><circle cx="330" cy="232" r="2.4"/><circle cx="400" cy="230" r="2.4"/>
+      <circle cx="470" cy="232" r="2.4"/><circle cx="530" cy="239" r="2.4"/><circle cx="590" cy="249" r="2.4"/>
+      <circle cx="650" cy="262" r="2.4"/><circle cx="710" cy="278" r="2.4"/>
+      <circle cx="120" cy="316" r="2"/><circle cx="200" cy="300" r="2"/><circle cx="280" cy="288" r="2"/>
+      <circle cx="360" cy="281" r="2"/><circle cx="440" cy="281" r="2"/><circle cx="520" cy="288" r="2"/>
+      <circle cx="600" cy="300" r="2"/><circle cx="680" cy="316" r="2"/>
+    </g>
+  </g>
+  <!-- stand light bokeh -->
+  <g fill="#f3e6bb" opacity=".5" filter="url(#b8)">
+    <circle cx="240" cy="252" r="5"/><circle cx="400" cy="244" r="5"/><circle cx="560" cy="252" r="5"/>
+    <circle cx="160" cy="300" r="4"/><circle cx="640" cy="300" r="4"/>
+  </g>
+  <!-- pitch -->
+  <path d="M0 372 Q400 300 800 372 L800 600 L0 600 Z" fill="url(#pitch)"/>
+  <g stroke="#dfe9dc" stroke-opacity=".28" fill="none">
+    <ellipse cx="400" cy="470" rx="128" ry="44" stroke-width="3"/>
+    <line x1="400" y1="352" x2="400" y2="600" stroke-width="3"/>
+    <path d="M0 420 Q400 356 800 420" stroke-width="2"/>
+  </g>
+  <g fill="#000" opacity=".08" filter="url(#b8)">
+    <path d="M0 470 Q400 428 800 470 L800 512 Q400 474 0 512 Z"/>
+    <path d="M0 552 Q400 516 800 552 L800 600 L0 600 Z"/>
+  </g>
+  <!-- volumetric light beams (soft) -->
+  <g filter="url(#b20)">
+    <path d="M62 168 L118 168 L268 470 L-30 470 Z" fill="url(#beam)"/>
+    <path d="M682 168 L738 168 L866 470 L530 470 Z" fill="url(#beam)"/>
+  </g>
+  <!-- floodlight towers (crisp foreground) -->
+  <g fill="#0d110e">
+    <rect x="86" y="150" width="8" height="380"/>
+    <path d="M64 128 h52 l-8 34 h-36 Z"/>
+    <rect x="706" y="150" width="8" height="380"/>
+    <path d="M684 128 h52 l-8 34 h-36 Z"/>
+  </g>
+  <g fill="#fff3cf">
+    <circle cx="76" cy="142" r="4"/><circle cx="90" cy="142" r="4"/><circle cx="104" cy="142" r="4"/>
+    <circle cx="76" cy="156" r="4"/><circle cx="90" cy="156" r="4"/><circle cx="104" cy="156" r="4"/>
+    <circle cx="696" cy="142" r="4"/><circle cx="710" cy="142" r="4"/><circle cx="724" cy="142" r="4"/>
+    <circle cx="696" cy="156" r="4"/><circle cx="710" cy="156" r="4"/><circle cx="724" cy="156" r="4"/>
+  </g>
+  <circle cx="90" cy="149" r="74" fill="url(#lamp)"/>
+  <circle cx="710" cy="149" r="74" fill="url(#lamp)"/>
+  <!-- ball -->
+  <g transform="translate(470,520)">
+    <ellipse cx="2" cy="16" rx="24" ry="8" fill="#000" opacity=".45" filter="url(#b8)"/>
+    <circle r="17" fill="#f2efe8"/>
+    <path d="M0 -9 l8 6 -3 10 h-10 l-3 -10 Z" fill="#171c18"/>
+    <path d="M-16 -2 l7 4 M16 -2 l-7 4 M-6 15 l3 -7 M6 15 l-3 -7" stroke="#171c18" stroke-width="2.5" fill="none"/>
+  </g>
+</svg>

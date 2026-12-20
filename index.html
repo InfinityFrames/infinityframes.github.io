@@ -8,12 +8,15 @@
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#2c3e2d">
   <link rel="canonical" href="https://infinityframes.store/">
+  <link rel="alternate" hreflang="en" href="https://infinityframes.store/">
+  <link rel="alternate" hreflang="x-default" href="https://infinityframes.store/">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
   <meta property="og:title" content="Premium Framed Posters UAE | Infinity Frames">
   <meta property="og:description" content="Shop premium framed posters in the UAE. Sports, cars, F1, Islamic quotes and more. Free delivery over 349 AED.">
   <meta property="og:url" content="https://infinityframes.store/">
+  <meta property="og:locale" content="en_AE">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://infinityframes.store/assets/images/og-default.jpg">
   <meta property="og:site_name" content="Infinity Frames">
@@ -21,13 +24,110 @@
   <meta name="twitter:title" content="Premium Framed Posters UAE | Infinity Frames">
   <meta name="twitter:description" content="Shop premium framed posters in the UAE. Sports, cars, F1, Islamic quotes and more.">
   <meta name="twitter:image" content="https://infinityframes.store/assets/images/og-default.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@300;400;500;600;700&family=Readex+Pro:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=25">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@300;400;500;600;700&family=Readex+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css?v=29">
+<style>
+
+/* collections mosaic (added back — uses your existing tokens) */
+.col-tile{position:absolute;inset:0;background-size:cover;background-position:center;filter:grayscale(.3) brightness(.72);transition:transform .8s cubic-bezier(.16,1,.3,1),filter .5s}
+.col-veil{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,14,11,.82),rgba(10,14,11,.05) 62%)}
+.col-meta{position:absolute;left:20px;right:20px;bottom:18px;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;z-index:2}
+.col-meta h3{font-size:clamp(1.15rem,2vw,1.7rem);color:#fff}
+.col-go{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;color:#fff;flex:none;transition:.4s cubic-bezier(.16,1,.3,1)}
+@media(max-width:767px){
+  /* collections become a swipeable row on phones, like Best Sellers */
+}
+
+/* ===== collection loop — LogoLoop-style marquee (vanilla port, no deps) ===== */
+.col-loop-section{max-width:none;margin:0;padding:34px 0 48px}
+.col-loop{position:relative;overflow:hidden;touch-action:pan-y;cursor:grab;padding:10px 0 8px;user-select:none;-webkit-user-select:none}
+.col-loop a{-webkit-user-drag:none}
+.col-loop.dragging{cursor:grabbing}
+.col-loop-track{display:flex;width:max-content;will-change:transform}
+@keyframes colLoopIn{from{opacity:0;transform:translate3d(-44px,16px,0) scale(.96)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+.col-loop-item{display:flex;flex-direction:column;align-items:center;gap:9px;margin-right:32px;text-decoration:none;color:inherit}
+.col-loop.js .col-loop-item{opacity:0}
+.col-loop.js.in .col-loop-item{animation:colLoopIn .6s cubic-bezier(.2,.75,.25,1) both}
+.col-loop.js.in .col-loop-item:nth-child(6n+1){animation-delay:0s}
+.col-loop.js.in .col-loop-item:nth-child(6n+2){animation-delay:.05s}
+.col-loop.js.in .col-loop-item:nth-child(6n+3){animation-delay:.1s}
+.col-loop.js.in .col-loop-item:nth-child(6n+4){animation-delay:.15s}
+.col-loop.js.in .col-loop-item:nth-child(6n+5){animation-delay:.2s}
+.col-loop.js.in .col-loop-item:nth-child(6n+6){animation-delay:.25s}
+.col-loop-mark{display:flex;align-items:center;justify-content:center;height:88px;color:#111;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.col-loop-mark svg{width:88px;height:88px;display:block;pointer-events:none}
+.col-loop-item:hover .col-loop-mark{transform:translateY(-5px) scale(1.12)}
+.col-loop-item:focus-visible{outline:none}
+.col-loop-item:focus-visible .col-loop-mark{outline:2px solid #171717;outline-offset:4px;border-radius:8px}
+.col-loop-label{font-family:var(--font-body);font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--color-text-muted);transition:color .25s}
+.col-loop-item:hover .col-loop-label{color:#111}
+@media(max-width:767px){
+  .col-loop-mark svg{width:68px;height:68px}
+  .col-loop-mark{height:68px}
+  .col-loop-section{padding:28px 0 32px}
+  .col-loop-item{margin-right:22px;gap:7px}
+  .col-loop-label{font-size:.6rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .col-loop.js .col-loop-item{opacity:1}
+  .col-loop.js.in .col-loop-item{animation:none}
+  .col-loop-mark{transition:none}
+}
+/* ===== Fathom-style footer - home page only (design proposal) ===== */
+.ftr{background:var(--color-footer);color:#fff;padding:64px 24px 34px;font-family:var(--font-body)}
+.ftr-inner{max-width:1180px;margin:0 auto}
+.ftr-top{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap}
+.ftr-cols{display:flex;gap:64px;flex-wrap:wrap}
+.ftr-col{display:flex;flex-direction:column;min-width:152px}
+.ftr-col-title{margin:0 0 14px;font-size:1rem;letter-spacing:.01em;text-transform:uppercase;font-weight:600;color:#fff}
+.ftr-col a{color:rgba(255,255,255,.75);text-decoration:none;font-size:1rem;font-weight:300;letter-spacing:.02em;text-transform:uppercase;padding:5px 0;transition:color .15s ease}
+.ftr-col a:hover{color:#fff}
+.ftr-side{display:flex;flex-direction:column;gap:14px;width:336px;max-width:100%}
+.ftr-card{background:rgba(255,255,255,.05);color:#fff;border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:22px 22px 24px}
+.ftr-card-title{margin:0 0 15px;font-size:17px;font-weight:600;color:#fff}
+.ftr-form{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-pill);padding:5px 5px 5px 18px}
+.ftr-form input{flex:1;min-width:0;border:0;outline:none;background:transparent;font:inherit;font-size:14.5px;color:#fff}
+.ftr-form input::placeholder{color:rgba(255,255,255,.45)}
+.ftr-form button{border:0;cursor:pointer;background:#fff;color:#121212;font:inherit;font-size:14.5px;font-weight:600;padding:11px 26px;border-radius:var(--radius-pill);transition:background .2s ease,transform .15s ease}
+.ftr-form button:hover{background:rgba(255,255,255,.85)}
+.ftr-form button:active{transform:scale(.96)}
+.ftr-follow{display:flex;align-items:center;justify-content:space-between;gap:16px;background:rgba(255,255,255,.05);color:#fff;border:1px solid rgba(255,255,255,.09);border-radius:var(--radius-pill);padding:13px 16px 13px 24px}
+.ftr-follow-label{font-size:16px;font-weight:600;color:#fff}
+.ftr-social{display:flex;gap:6px}
+.ftr-social a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:transparent;color:rgba(255,255,255,.7);transition:background .2s ease,color .2s ease}
+.ftr-social a:hover{background:rgba(255,255,255,.12);color:#fff}
+.ftr-social svg{width:19px;height:19px;display:block}
+.ftr-word-wrap{margin:58px 0 30px}
+.ftr-word{display:block;width:100%;height:auto}
+.ftr-word text{font-family:ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-weight:700;font-size:152px;letter-spacing:-.04em;fill:#fff}
+.ftr-bottom{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:13.5px;color:rgba(255,255,255,.55)}
+.ftr-legal{display:flex;gap:28px}
+.ftr-legal a{color:rgba(255,255,255,.55);text-decoration:none;transition:color .2s ease}
+.ftr-legal a:hover{color:#fff}
+@media (max-width:900px){
+.ftr-top{flex-direction:column;gap:36px}
+.ftr-side{width:100%}
+.ftr-cols{gap:40px}
+.ftr-word-wrap{margin:44px 0 26px}
+}
+@media (max-width:560px){
+.ftr{padding:48px 18px 28px}
+.ftr-cols{gap:28px}
+.ftr-col{min-width:118px}
+.ftr-form{padding-left:14px}
+.ftr-form button{padding:10px 20px}
+.ftr-follow{padding-left:20px}
+}
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Infinity Frames","url":"https://infinityframes.store/","logo":"https://infinityframes.store/assets/images/nav22.svg","sameAs":["https://www.instagram.com/infinityframesae/"],"contactPoint":{"@type":"ContactPoint","email":"info.infinityframes@gmail.com","telephone":"+971-50-390-9766","contactType":"customer service","availableLanguage":["English","Arabic"]}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Infinity Frames","url":"https://infinityframes.store/","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://infinityframes.store/search/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Bestsellers","itemListElement":[{"@type":"ListItem","position":1,"name":"FERRARI 812 GTS - MANSORY STALLONE TEMPESTA NERA","url":"https://infinityframes.store/products/ferrari-812-gts/","image":"https://infinityframes.store/assets/images/Porducts/ferrari-812-gts.webp"},{"@type":"ListItem","position":2,"name":"LIONEL MESSI - GREATEST OF ALL TIME","url":"https://infinityframes.store/products/messi-goat/","image":"https://infinityframes.store/assets/images/Porducts/messi-goat.webp"},{"@type":"ListItem","position":3,"name":"CRISTIANO RONALDO - GOAT","url":"https://infinityframes.store/products/ronaldo-goat-shadow/","image":"https://infinityframes.store/assets/images/Porducts/ronaldo-goat-shadow.webp"},{"@type":"ListItem","position":4,"name":"ROLLS ROYCE - SPIRIT OF ECSTASY","url":"https://infinityframes.store/products/rolls-royce-spirit-of-ecstasy/","image":"https://infinityframes.store/assets/images/Porducts/rolls-royce-spirit-of-ecstasy.webp"}]}</script>
 
 <!-- Google Analytics -->
-
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4YL1GQRSX6"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4YL1GQRSX6");</script>
 </head>
 <body class="has-hero">
   <div class="header-wrap">
@@ -38,6 +138,7 @@
         <a href="/">Home</a>
         <a href="/collections/all">ALL POSTERS</a>
         <a href="/collections/new-drops">New Drops</a>
+        <a href="/blog/">Blog</a>
         <div class="nav-collections-wrap" id="nav-collections">
           <span class="nav-collections-trigger" onclick="this.parentElement.classList.toggle('open')">Collections <svg width="10" height="6" viewBox="0 0 10 6" fill="none" style="margin-left:4px;vertical-align:middle"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div class="collections-dropdown" id="collections-dropdown"></div>
@@ -81,6 +182,7 @@
     <a href="/">Home</a>
     <a href="/collections/new-drops">New Drops</a>
     <a href="/collections/all">All Posters</a>
+    <a href="/blog/">Blog</a>
     <div class="menu-collections-trigger" onclick="document.getElementById('mobile-menu').classList.remove('open');document.getElementById('mobile-collections-page').classList.add('open')">Collections <svg class="menu-collections-arrow" viewBox="0 0 14 10" width="14" height="10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg></div>
     <a href="https://wa.me/971503909766" target="_blank">Contact Us</a>
     <a href="/account/" class="mobile-menu-login"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-account" viewBox="0 0 18 19"><path fill="currentColor" fill-rule="evenodd" d="M6 4.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-4a4 4 0 1 0 0 8 4 4 0 0 0 0-8m5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15M9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35" clip-rule="evenodd"></path></svg> Log in</a>
@@ -93,7 +195,6 @@
     <a href="/collections/music">Music</a>
     <a href="/collections/islamic-quotes">Islamic Quotes</a>
     <a href="/collections/limited-pieces">Limited Pieces</a>
-    <a href="/collections/custom-made">Custom Made</a>
     <a href="/collections/f1">F1</a>
     <a href="https://wa.me/971503909766" target="_blank">Customize Yours</a>
   </nav>
@@ -101,17 +202,17 @@
   <main>
     <section class="hero" id="hero">
       <div class="hero-slides">
-        <div class="hero-slide active"><div class="hero-slide-bg" style="background-image:url('/assets/images/Porducts/ferrari-812-gts.webp')"></div></div>
-        <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Hero-image-cars.webp')"></div></div>
-        <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Hero-image-football1.webp')"></div></div>
+        <div class="hero-slide active"><div class="hero-slide-bg" style="background-image:url('/assets/images/Hero-image-football1.webp')"></div></div>
         <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Hero-image-F1.webp')"></div></div>
+        <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Hero-image-cars.webp')"></div></div>
+        <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Porducts/ferrari-812-gts.webp')"></div></div>
         <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Porducts/rolls-royce-spirit-of-ecstasy.webp')"></div></div>
       </div>
       <div class="hero-slides-mobile">
-        <div class="hero-slide active"><div class="hero-slide-bg" style="background-image:url('/assets/images/Porducts/ferrari-812-gts.webp')"></div></div>
-        <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Hero-image-cars-mobile.webp')"></div></div>
-        <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Hero-image-football1-mobile.webp')"></div></div>
+        <div class="hero-slide active"><div class="hero-slide-bg" style="background-image:url('/assets/images/Hero-image-football1-mobile.webp')"></div></div>
         <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Hero-image-F1-mobile.webp')"></div></div>
+        <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Hero-image-cars-mobile.webp')"></div></div>
+        <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Porducts/ferrari-812-gts.webp')"></div></div>
         <div class="hero-slide"><div class="hero-slide-bg" style="background-image:url('/assets/images/Porducts/rolls-royce-spirit-of-ecstasy.webp')"></div></div>
       </div>
       <div class="hero-content">
@@ -124,19 +225,19 @@
       </div>
       <div class="hero-nav" id="hero-nav">
         <div class="hero-nav-item active" data-slide="0">
-          <div class="hero-nav-label">FERRARI 812 GTS</div>
-          <div class="hero-nav-track"><div class="hero-nav-fill"></div></div>
-        </div>
-        <div class="hero-nav-item" data-slide="1">
-          <div class="hero-nav-label">CARS</div>
-          <div class="hero-nav-track"><div class="hero-nav-fill"></div></div>
-        </div>
-        <div class="hero-nav-item" data-slide="2">
           <div class="hero-nav-label">FOOTBALL</div>
           <div class="hero-nav-track"><div class="hero-nav-fill"></div></div>
         </div>
-        <div class="hero-nav-item" data-slide="3">
+        <div class="hero-nav-item" data-slide="1">
           <div class="hero-nav-label">F1</div>
+          <div class="hero-nav-track"><div class="hero-nav-fill"></div></div>
+        </div>
+        <div class="hero-nav-item" data-slide="2">
+          <div class="hero-nav-label">CARS</div>
+          <div class="hero-nav-track"><div class="hero-nav-fill"></div></div>
+        </div>
+        <div class="hero-nav-item" data-slide="3">
+          <div class="hero-nav-label">FERRARI 812 GTS</div>
           <div class="hero-nav-track"><div class="hero-nav-fill"></div></div>
         </div>
         <div class="hero-nav-item" data-slide="4">
@@ -146,8 +247,398 @@
       </div>
     </section>
 
+    <section class="section col-loop-section">
+      <div class="col-loop" id="col-loop">
+        <div class="col-loop-track" id="col-loop-track">
+
+          <a class="col-loop-item" draggable="false" href="/collections/sports">
+            <span class="col-loop-mark"><svg viewBox="0 0 500 500" aria-hidden="true">
+  <defs>
+    <radialGradient id="ballGradient" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="55%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </radialGradient>
+    <clipPath id="ballClip">
+      <circle cx="242" cy="245" r="172" />
+    </clipPath>
+  </defs>
+  <circle cx="268" cy="252" r="172" fill="#1E3A8A" />
+  <circle cx="242" cy="245" r="172" fill="url(#ballGradient)" stroke="#1E3A8A" stroke-width="3" />
+  <g clip-path="url(#ballClip)" stroke="#1E3A8A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="218,128 292,146 315,216 266,272 190,256 168,184" fill="#BFDBFE" fill-opacity="0.65" />
+    <path d="M 192,90 L 218,128 M 312,115 L 292,146 M 192,90 C 232,78 278,88 312,115" fill="none" />
+    <path d="M 312,115 C 348,136 374,165 390,196 L 376,225 L 315,216" fill="none" />
+    <path d="M 376,225 L 385,302 C 365,332 338,354 304,368 L 278,342 L 266,272" fill="none" />
+    <path d="M 385,302 L 405,314" fill="none" />
+    <path d="M 278,342 L 208,374 L 206,404 C 242,412 280,406 312,388 L 304,368" fill="none" />
+    <path d="M 190,256 L 152,318 L 208,374" fill="none" />
+    <path d="M 152,318 L 106,310 C 122,350 156,384 206,404" fill="none" />
+    <path d="M 168,184 L 114,180 L 84,232 C 86,262 94,288 106,310" fill="none" />
+    <path d="M 114,180 L 124,132 C 142,112 166,98 192,90" fill="none" />
+    <circle cx="242" cy="245" r="165" fill="none" stroke="#1E3A8A" stroke-width="1.5" stroke-opacity="0.35" />
+  </g>
+</svg></span>
+            <span class="col-loop-label">Sports</span>
+          </a>
+
+          <a class="col-loop-item" draggable="false" href="/collections/cars">
+            <span class="col-loop-mark"><svg viewBox="0 0 500 500" aria-hidden="true">
+  <defs>
+    <radialGradient id="navyRimGrad" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </radialGradient>
+    <mask id="wheelCutouts">
+      <rect width="500" height="500" fill="black" />
+      <circle cx="240" cy="242" r="172" fill="white" />
+      <circle cx="240" cy="242" r="130" fill="black" />
+      <circle cx="240" cy="242" r="58" fill="white" />
+      <g fill="white">
+        <path d="M 212,195 C 195,165 182,135 198,112 L 222,115 C 210,140 222,168 242,190 Z" />
+        <path d="M 268,195 C 282,165 292,138 286,115 L 306,125 C 308,150 296,178 282,205 Z" />
+        <path d="M 294,238 C 325,228 350,210 365,195 L 372,218 C 350,235 322,250 292,256 Z" />
+        <path d="M 282,282 C 308,298 335,310 355,312 L 342,332 C 318,326 290,312 266,294 Z" />
+        <path d="M 232,298 C 235,328 245,355 256,372 L 232,374 C 220,352 212,324 212,294 Z" />
+        <path d="M 192,265 C 165,285 148,312 142,332 L 126,314 C 138,290 160,265 186,250 Z" />
+        <path d="M 188,222 C 158,218 130,220 112,226 L 116,202 C 140,198 168,200 196,206 Z" />
+      </g>
+      <circle cx="240" cy="242" r="35" fill="black" />
+      <circle cx="242" cy="193" r="6.5" fill="black" />
+      <circle cx="289" cy="248" r="6.5" fill="black" />
+      <circle cx="235" cy="291" r="6.5" fill="black" />
+      <circle cx="191" cy="244" r="6.5" fill="black" />
+    </mask>
+  </defs>
+  <g transform="translate(15, 13)">
+    <circle cx="240" cy="242" r="172" fill="#1E3A8A" mask="url(#wheelCutouts)" />
+    <circle cx="240" cy="242" r="46" fill="none" stroke="#1E3A8A" stroke-width="14" />
+  </g>
+  <g transform="translate(8, 7)">
+    <circle cx="240" cy="242" r="172" fill="#3B82F6" mask="url(#wheelCutouts)" />
+  </g>
+  <circle cx="240" cy="242" r="172" fill="url(#navyRimGrad)" stroke="#1E3A8A" stroke-width="2" mask="url(#wheelCutouts)" />
+  <circle cx="240" cy="242" r="171" fill="none" stroke="#1E3A8A" stroke-width="2.5" />
+  <circle cx="240" cy="242" r="35" fill="none" stroke="#1E3A8A" stroke-width="2.2" />
+  <circle cx="242" cy="193" r="6.5" fill="none" stroke="#1E3A8A" stroke-width="2" />
+  <circle cx="289" cy="248" r="6.5" fill="none" stroke="#1E3A8A" stroke-width="2" />
+  <circle cx="235" cy="291" r="6.5" fill="none" stroke="#1E3A8A" stroke-width="2" />
+  <circle cx="191" cy="244" r="6.5" fill="none" stroke="#1E3A8A" stroke-width="2" />
+</svg></span>
+            <span class="col-loop-label">Cars</span>
+          </a>
+
+          <a class="col-loop-item" draggable="false" href="/collections/music">
+            <span class="col-loop-mark"><svg viewBox="0 0 500 500" aria-hidden="true">
+  <defs>
+    <radialGradient id="discBodyGrad" cx="36%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="48%" stop-color="#EFF6FF" />
+      <stop offset="82%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </radialGradient>
+    <linearGradient id="coreNavyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="55%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+    <linearGradient id="accentSkyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="255" cy="442" rx="145" ry="12" fill="#1E3A8A" fill-opacity="0.16" />
+  <circle cx="268" cy="252" r="172" fill="#1E3A8A" />
+  <circle cx="242" cy="245" r="172" fill="url(#discBodyGrad)" stroke="#1E3A8A" stroke-width="4" />
+  <g fill="none" stroke="#3B82F6" stroke-linecap="round">
+    <circle cx="242" cy="245" r="152" stroke-width="1.5" stroke-opacity="0.35" />
+    <circle cx="242" cy="245" r="136" stroke-width="1.5" stroke-opacity="0.28" />
+    <circle cx="242" cy="245" r="120" stroke-width="1.5" stroke-opacity="0.22" />
+    <path d="M 134,154 A 140,140 0 0,1 215,108" stroke="#FFFFFF" stroke-width="6" stroke-opacity="0.85" />
+    <path d="M 350,336 A 140,140 0 0,1 269,382" stroke="#60A5FA" stroke-width="5" stroke-opacity="0.45" />
+  </g>
+  <circle cx="242" cy="245" r="98" fill="url(#coreNavyGrad)" stroke="#1E3A8A" stroke-width="3.5" />
+  <circle cx="242" cy="245" r="86" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-opacity="0.55" stroke-dasharray="12 6" />
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(4, 4)" fill="#0F172A" opacity="0.55">
+      <ellipse cx="216" cy="284" rx="18" ry="13" transform="rotate(-18 216 284)" />
+      <ellipse cx="266" cy="272" rx="18" ry="13" transform="rotate(-18 266 272)" />
+      <path d="M 229,280 L 229,200 L 279,188 L 279,268 L 268,268 L 268,208 L 240,215 L 240,280 Z" />
+    </g>
+    <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5">
+      <ellipse cx="216" cy="284" rx="18" ry="13" transform="rotate(-18 216 284)" />
+      <ellipse cx="266" cy="272" rx="18" ry="13" transform="rotate(-18 266 272)" />
+      <path d="M 229,280 L 229,200 L 279,188 L 279,268 L 268,268 L 268,208 L 240,215 L 240,280 Z" />
+    </g>
+    <path d="M 234,205 L 274,195" stroke="#93C5FD" stroke-width="3.5" />
+  </g>
+  <g stroke="#1E3A8A" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="356" cy="142" r="16" fill="url(#accentSkyGrad)" stroke-width="3" />
+    <circle cx="356" cy="142" r="6" fill="#FFFFFF" stroke-width="2" />
+    <path d="M 352,154 L 328,224 L 312,242" fill="none" stroke="#1E3A8A" stroke-width="6.5" />
+    <path d="M 352,154 L 328,224 L 312,242" fill="none" stroke="#DBEAFE" stroke-width="2.5" />
+    <rect x="301" y="236" width="16" height="10" rx="3" transform="rotate(-48 309 241)" fill="#1E3A8A" stroke-width="2" />
+  </g>
+</svg></span>
+            <span class="col-loop-label">Music</span>
+          </a>
+
+          <a class="col-loop-item" draggable="false" href="/collections/islamic-quotes">
+            <span class="col-loop-mark"><svg viewBox="0 0 500 500" aria-hidden="true">
+  <defs>
+    <radialGradient id="emblemFillGrad" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </radialGradient>
+    <linearGradient id="emblemAccentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BFDBFE" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <g id="islamic-logo-silhouette">
+      <rect x="115" y="115" width="250" height="250" rx="28" />
+      <rect x="115" y="115" width="250" height="250" rx="28" transform="rotate(45 240 240)" />
+    </g>
+  </defs>
+  <use href="#islamic-logo-silhouette" transform="translate(18, 16)" fill="#1E3A8A" stroke="#1E3A8A" stroke-width="4" stroke-linejoin="round" />
+  <g stroke="#1E3A8A" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#islamic-logo-silhouette" fill="url(#emblemAccentGrad)" />
+    <path d="M 145,322 L 145,222 C 145,168 188,132 240,98 C 292,132 335,168 335,222 L 335,322 C 295,336 268,342 240,352 C 212,342 185,336 145,322 Z" fill="url(#emblemFillGrad)" />
+    <g transform="translate(240, 174)">
+      <path d="M -8,-24 A 26,26 0 1,0 22,8 A 20,20 0 1,1 -8,-24 Z" fill="#1E3A8A" />
+      <polygon points="15,-17 18,-10 25,-10 20,-5 22,2 15,-2 8,2 10,-5 5,-10 12,-10" fill="#1E3A8A" stroke-width="1.5" />
+    </g>
+    <g transform="translate(0, 8)">
+      <path d="M 152,248 C 188,242 218,248 240,264 C 262,248 292,242 328,248 L 328,312 C 292,306 262,312 240,328 C 218,312 188,306 152,312 Z" fill="#1E3A8A" />
+      <path d="M 160,240 C 192,235 220,242 240,258 L 240,316 C 220,300 192,294 160,299 Z" fill="#FFFFFF" />
+      <path d="M 320,240 C 288,235 260,242 240,258 L 240,316 C 260,300 288,294 320,299 Z" fill="#EFF6FF" />
+      <path d="M 176,260 C 194,257 210,260 224,267" fill="none" stroke="#3B82F6" stroke-width="3" />
+      <path d="M 176,276 C 194,273 210,276 224,283" fill="none" stroke="#3B82F6" stroke-width="3" />
+      <path d="M 304,260 C 286,257 270,260 256,267" fill="none" stroke="#3B82F6" stroke-width="3" />
+      <path d="M 304,276 C 286,273 270,276 256,283" fill="none" stroke="#3B82F6" stroke-width="3" />
+    </g>
+  </g>
+</svg></span>
+            <span class="col-loop-label">Islamic Quotes</span>
+          </a>
+
+          <a class="col-loop-item" draggable="false" href="/collections/sheikhs">
+            <span class="col-loop-mark"><svg viewBox="0 0 500 500" aria-hidden="true">
+  <g stroke="#1E3A8A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 168,136 L 118,325 C 155,305 180,295 198,290 L 188,162 Z" fill="#60A5FA" />
+    <path d="M 332,136 L 382,325 C 345,305 320,295 302,290 L 312,162 Z" fill="#60A5FA" />
+    <path d="M 182,125 C 182,45 318,45 318,125 L 383,320 C 340,295 315,288 302,285 L 310,168 C 310,152 298,150 282,155 C 260,162 240,162 218,155 C 202,150 190,152 190,168 L 198,285 C 185,288 160,295 117,320 Z" fill="#DBEAFE" />
+    <path d="M 335,180 L 362,280" fill="none" />
+    <path d="M 165,180 L 138,280" fill="none" />
+    <rect x="160" y="98" width="180" height="18" rx="9" fill="#1E3A8A" />
+    <rect x="157" y="116" width="186" height="18" rx="9" fill="#1E3A8A" />
+    <path d="M 81,412 C 88,335 120,300 198,285 L 250,312 L 302,285 C 380,300 412,335 419,412 C 365,435 305,445 250,445 C 195,445 135,435 81,412 Z" fill="#93C5FD" />
+    <line x1="250" y1="312" x2="250" y2="445" />
+    <path d="M 197,285 L 200,261 C 225,270 245,282 250,312 C 230,304 212,295 197,285 Z" fill="#EFF6FF" />
+    <path d="M 303,285 L 300,261 C 275,270 255,282 250,312 C 270,304 288,295 303,285 Z" fill="#EFF6FF" />
+    <path d="M 162,294 L 222,443" fill="none" />
+    <path d="M 183,289 L 238,444" fill="none" />
+    <path d="M 181,316 L 195,350 L 206,352 L 218,382" fill="none" />
+    <path d="M 338,294 L 278,443" fill="none" />
+    <path d="M 317,289 L 262,444" fill="none" />
+    <path d="M 319,316 L 305,350 L 294,352 L 282,382" fill="none" />
+  </g>
+</svg></span>
+            <span class="col-loop-label">Sheikhs</span>
+          </a>
+
+          <a class="col-loop-item" draggable="false" href="/collections/f1">
+            <span class="col-loop-mark"><svg viewBox="0 0 800 380" width="800" height="380" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="chassisGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="35%" stop-color="#EFF6FF" />
+      <stop offset="75%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+    <linearGradient id="sidepodShadowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFDBFE" />
+      <stop offset="55%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="aeroFoilGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <radialGradient id="tireGrad" cx="42%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="55%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </radialGradient>
+    <radialGradient id="rimGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="60%" stop-color="#93C5FD" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </radialGradient>
+    <g id="f1-pro-silhouette">
+      <path d="M 56,124 L 130,124 L 138,198 L 76,198 Z" />
+      <path d="M 105,198 L 152,132 C 210,134 275,134 316,122 L 354,122 L 378,158 C 418,144 460,148 486,166 L 652,196 C 705,206 736,220 744,238 L 720,248 L 125,248 Z" />
+      <path d="M 668,210 L 754,216 L 760,250 L 660,250 Z" />
+      <circle cx="172" cy="222" r="58" />
+      <circle cx="622" cy="224" r="55" />
+    </g>
+  </defs>
+  <ellipse cx="412" cy="286" rx="355" ry="12" fill="#1E3A8A" fill-opacity="0.16" />
+  <use href="#f1-pro-silhouette" transform="translate(16, 14)" fill="#1E3A8A" stroke="#1E3A8A" stroke-width="3" stroke-linejoin="round" />
+  <g stroke="#1E3A8A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 114,186 L 126,226 L 146,226 L 134,186 Z" fill="#1E3A8A" />
+    <rect x="92" y="132" width="12" height="18" rx="3" fill="#60A5FA" />
+    <path d="M 56,124 L 130,124 L 138,198 L 76,198 Z" fill="url(#aeroFoilGrad)" />
+    <path d="M 62,140 L 131,140 M 67,156 L 133,156 M 72,172 L 135,172" stroke-width="1.8" />
+    <path d="M 82,184 L 122,184 M 86,191 L 126,191" stroke-width="1.5" stroke-opacity="0.7" />
+    <path d="M 215,244 L 568,244 L 578,253 L 208,253 Z" fill="#1E3A8A" />
+    <path d="M 285,244 L 302,237 L 365,237 L 378,244 Z" fill="#60A5FA" />
+    <path d="M 455,244 L 468,238 L 515,238 L 525,244 Z" fill="#60A5FA" />
+    <path d="M 142,226 L 162,144 C 226,144 282,142 316,122 L 358,122 L 378,162 L 462,166 L 652,198 C 705,208 736,220 744,238 L 720,245 L 215,245 Z" fill="url(#chassisGrad)" />
+    <path d="M 162,144 L 152,128 C 218,129 270,132 304,130 L 282,144 Z" fill="#BFDBFE" />
+    <path d="M 320,126 L 350,126 L 346,144 L 323,144 Z" fill="#1E3A8A" />
+    <path d="M 332,122 L 332,112 L 344,112 L 344,117 L 336,117 L 336,122 Z" fill="#1E3A8A" />
+    <path d="M 238,243 C 262,194 328,174 432,178 L 422,216 C 355,216 306,226 284,243 Z" fill="url(#sidepodShadowGrad)" />
+    <path d="M 424,178 L 436,178 L 428,216 L 416,216 Z" fill="#1E3A8A" />
+    <g stroke="#1E3A8A" stroke-width="1.8">
+      <line x1="274" y1="158" x2="296" y2="155" />
+      <line x1="283" y1="166" x2="305" y2="163" />
+      <line x1="292" y1="174" x2="314" y2="171" />
+      <line x1="301" y1="182" x2="323" y2="179" />
+    </g>
+    <path d="M 178,202 C 295,196 452,198 708,228" fill="none" stroke="#2563EB" stroke-width="3.5" />
+    <path d="M 174,210 C 292,204 450,206 704,234" fill="none" stroke="#60A5FA" stroke-width="2" />
+    <path d="M 552,182 L 544,244" fill="none" stroke="#1E3A8A" stroke-width="1.4" stroke-opacity="0.55" />
+    <path d="M 656,199 L 650,244" fill="none" stroke="#1E3A8A" stroke-width="1.4" stroke-opacity="0.55" />
+    <path d="M 388,162 C 388,144 420,144 422,162 Z" fill="#FFFFFF" />
+    <path d="M 387,153 L 396,151 L 398,156 L 388,158 Z" fill="#3B82F6" stroke="none" />
+    <path d="M 406,151 L 421,154 L 420,160 L 406,158 Z" fill="#1E3A8A" />
+    <path d="M 442,166 L 456,158 L 464,160 L 452,168 Z" fill="#DBEAFE" />
+    <path d="M 372,161 C 402,138 446,144 472,167" fill="none" stroke="#DBEAFE" stroke-width="6" />
+    <path d="M 372,161 C 402,138 446,144 472,167" fill="none" stroke="#1E3A8A" stroke-width="2" />
+    <path d="M 548,206 L 582,216 M 546,226 L 580,228" stroke="#1E3A8A" stroke-width="3.5" />
+    <path d="M 668,210 L 754,216 L 760,250 L 660,250 Z" fill="url(#aeroFoilGrad)" />
+    <path d="M 672,222 L 755,227 M 668,233 L 757,238 M 664,242 L 758,246" stroke-width="1.8" />
+    <path d="M 692,226 L 732,232" stroke="#FFFFFF" stroke-width="2" />
+    <g>
+      <circle cx="172" cy="222" r="58" fill="url(#tireGrad)" />
+      <circle cx="172" cy="222" r="47" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-dasharray="95 16" />
+      <circle cx="172" cy="222" r="32" fill="#1E3A8A" />
+      <circle cx="172" cy="222" r="27" fill="url(#rimGrad)" />
+      <circle cx="172" cy="222" r="16" fill="none" stroke="#1E3A8A" stroke-width="1.8" />
+      <circle cx="172" cy="222" r="8" fill="#1E3A8A" />
+      <circle cx="172" cy="222" r="3.5" fill="#93C5FD" stroke="none" />
+    </g>
+    <g>
+      <circle cx="622" cy="224" r="55" fill="url(#tireGrad)" />
+      <circle cx="622" cy="224" r="44" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-dasharray="90 15" />
+      <circle cx="622" cy="224" r="30" fill="#1E3A8A" />
+      <circle cx="622" cy="224" r="25" fill="url(#rimGrad)" />
+      <circle cx="622" cy="224" r="15" fill="none" stroke="#1E3A8A" stroke-width="1.8" />
+      <circle cx="622" cy="224" r="7.5" fill="#1E3A8A" />
+      <circle cx="622" cy="224" r="3.5" fill="#93C5FD" stroke="none" />
+    </g>
+  </g>
+</svg></span>
+            <span class="col-loop-label">F1</span>
+          </a>
+
+        </div>
+      </div>
+      <script>
+      (function(){
+        var loop=document.getElementById('col-loop'),track=document.getElementById('col-loop-track');
+        if(!loop||!track||track.dataset.cloned)return;
+        var base=track.innerHTML,baseCount=track.children.length;
+        track.innerHTML='';
+        track.insertAdjacentHTML('beforeend',base);
+        track.insertAdjacentHTML('beforeend',base);
+        var COPYW=0,copies=2;
+        function needCopies(){
+          var w=Math.max(document.documentElement.clientWidth,window.innerWidth||0);
+          return Math.max(3,Math.ceil((w+COPYW)/COPYW));
+        }
+        function grow(){
+          if(!(COPYW>0))return;
+          var need=needCopies();
+          while(copies<need){track.insertAdjacentHTML('beforeend',base);copies++;}
+          for(var i=baseCount;i<track.children.length;i++){var el=track.children[i];el.setAttribute('aria-hidden','true');el.tabIndex=-1;}
+        }
+        if(track.children[baseCount]){
+          COPYW=track.children[baseCount].getBoundingClientRect().left-track.children[0].getBoundingClientRect().left;
+        }
+        if(!(COPYW>0))COPYW=track.scrollWidth/2;
+        grow();
+        function recalc(){
+          if(track.children.length<baseCount*2)return;
+          var nw=track.children[baseCount].getBoundingClientRect().left-track.children[0].getBoundingClientRect().left;
+          if(nw>0)COPYW=nw;
+          grow();
+        }
+        if(document.fonts&&document.fonts.ready&&document.fonts.ready.then){document.fonts.ready.then(recalc);}
+        window.addEventListener('resize',grow);
+        loop.classList.add('js');
+        track.dataset.cloned='1';
+        if(!('IntersectionObserver' in window)){loop.classList.add('in');}
+        else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){loop.classList.add('in');io.disconnect();}});},{threshold:.25});io.observe(loop);}
+
+        /* drag/swipe only (no auto-move): wraps on one copy width -> infinite, never hits an end.
+           On release it coasts with momentum, then eases to a stop. */
+        var offset=0,startX=0,startOffset=0,dragging=false,moved=false,downA=null;
+        var vel=0,lastMoveT=0,lastMoveX=0,lastT=0,rafId=0;
+        function now(){return (window.performance&&performance.now)?performance.now():Date.now();}
+        function wrap(v){if(!(COPYW>0))return 0;return((v%COPYW)+COPYW)%COPYW;}
+        function render(){track.style.transform='translate3d('+(-offset)+'px,0,0)';}
+        function stopCoast(){if(rafId){cancelAnimationFrame(rafId);rafId=0;}vel=0;}
+        function coast(t){
+          var dt=Math.min((t-lastT)/1000,.032);lastT=t;
+          offset=wrap(offset-vel*dt);
+          vel*=Math.exp(-dt*3.4);
+          render();
+          if(Math.abs(vel)>6){rafId=requestAnimationFrame(coast);}else{vel=0;rafId=0;}
+        }
+        loop.addEventListener('pointerdown',function(e){
+          if(e.button&&e.button!==0)return;
+          stopCoast();
+          dragging=true;moved=false;startX=e.clientX;startOffset=offset;
+          downA=(e.target&&e.target.closest)?e.target.closest('a.col-loop-item'):null;
+          lastMoveT=now();lastMoveX=e.clientX;vel=0;
+          loop.classList.add('dragging');
+          try{loop.setPointerCapture(e.pointerId);}catch(err){}
+        });
+        loop.addEventListener('pointermove',function(e){
+          if(!dragging)return;
+          var dx=e.clientX-startX;
+          if(Math.abs(dx)>4)moved=true;
+          offset=wrap(startOffset-dx);render();
+          var t=now(),dtm=t-lastMoveT;
+          if(dtm>0&&dtm<120){vel=(e.clientX-lastMoveX)/dtm*1000;}
+          lastMoveT=t;lastMoveX=e.clientX;
+        });
+        function endDrag(){
+          dragging=false;loop.classList.remove('dragging');
+          if(now()-lastMoveT>90)vel=0;
+          if(!moved||Math.abs(vel)<40){vel=0;return;}
+          lastT=now();rafId=requestAnimationFrame(coast);
+        }
+        loop.addEventListener('pointerup',endDrag);
+        loop.addEventListener('pointercancel',endDrag);
+        loop.addEventListener('lostpointercapture',endDrag);
+        loop.addEventListener('click',function(e){
+          var a=(e.target&&e.target.closest)?e.target.closest('a.col-loop-item'):null;
+          if(moved){e.preventDefault();e.stopPropagation();moved=false;downA=null;return;}
+          if(!a&&downA){e.stopPropagation();location.href=downA.href;}
+          downA=null;
+        },true);
+        loop.addEventListener('dragstart',function(e){e.preventDefault();});
+      })();
+      </script>
+    </section>
+
     <section class="section">
-      <h2 class="section-title" style="font-family:var(--font-body);font-weight:600;letter-spacing:1px;color:#171717;text-transform:uppercase">BEST SELLERS</h2>
+      <h2 class="section-title" style="font-family:var(--font-body);font-weight:600;letter-spacing:1px;color:#171717;text-transform:uppercase;margin-top:14px;margin-bottom:14px">BEST SELLERS</h2>
       <div class="bestsellers-wrap">
         <button class="bs-arrow bs-prev" onclick="Store.scrollBestsellers(-1)" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polyline points="15 18 9 12 15 6"/></svg></button>
         <div class="bestsellers-track" id="bestsellers-track"></div>
@@ -164,59 +655,54 @@
         <div class="testimonials-wrap">
           <div class="testimonials-track" id="testimonials-track">
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/placeholder.svg" alt="Customer frame" loading="lazy"></div>
+              <div class="testimonial-media"><img src="/assets/images/reviews/framed-posters-display-duo.webp" alt="Framed posters display on wall" loading="lazy"></div>
               <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">شكراً عالمية الصراحة 🔥🤍</p>
               <p class="testimonial-author">@Ahmed K.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/placeholder.svg" alt="Customer frame" loading="lazy"></div>
+              <div class="testimonial-media"><img src="/assets/images/reviews/tokyo-cityscape-poster-review.webp" alt="Tokyo cityscape framed poster on wall" loading="lazy"></div>
               <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">Super fast delivery and great quality 🔥</p>
               <p class="testimonial-author">@Sara M.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/placeholder.svg" alt="Customer frame" loading="lazy"></div>
+              <div class="testimonial-media"><img src="/assets/images/reviews/red-racing-car-poster-review.webp" alt="Red racing car framed poster" loading="lazy"></div>
               <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">الجودة خرافية افضل محل لوحات ✨</p>
               <p class="testimonial-author">@Rami H.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/placeholder.svg" alt="Customer frame" loading="lazy"></div>
+              <div class="testimonial-media"><img src="/assets/images/reviews/sports-car-poster-review.webp" alt="Sports car framed poster in living room" loading="lazy"></div>
               <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">وصلت الطلبيه و كانت فوق المسوطع ✨</p>
               <p class="testimonial-author">@Fatima A.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/placeholder.svg" alt="Customer frame" loading="lazy"></div>
+              <div class="testimonial-media"><img src="/assets/images/reviews/tech-workspace-poster-review.webp" alt="Tech workspace with framed poster" loading="lazy"></div>
               <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">Best quality frames you can find in UAE</p>
               <p class="testimonial-author">@Omar S.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/placeholder.svg" alt="Customer frame" loading="lazy"></div>
+              <div class="testimonial-media"><img src="/assets/images/reviews/framed-suv-poster-wall.webp" alt="Framed SUV poster on gallery wall" loading="lazy"></div>
               <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">Love my gallery wall 🔥</p>
               <p class="testimonial-author">@Layla M.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/placeholder.svg" alt="Customer frame" loading="lazy"></div>
+              <div class="testimonial-media"><img src="/assets/images/reviews/framed-suv-poster-countertop.webp" alt="Framed SUV poster on countertop" loading="lazy"></div>
               <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">Perfect for my daughter 🤍</p>
               <p class="testimonial-author">@Yasmin T.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/placeholder.svg" alt="Customer frame" loading="lazy"></div>
+              <div class="testimonial-media"><img src="/assets/images/reviews/framed-jet-fighter-poster.webp" alt="Framed jet fighter poster on wall" loading="lazy"></div>
               <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">The Ronaldo frame looks insane on my wall</p>
               <p class="testimonial-author">@Hamad K.</p>
             </div>
-            <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/placeholder.svg" alt="Customer frame" loading="lazy"></div>
-              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
-              <p class="testimonial-text">Great customer service ✨</p>
-              <p class="testimonial-author">@Nadia R.</p>
-            </div>
+
           </div>
           <div class="testimonials-bottom">
             <button class="testi-arrow testi-prev" aria-label="Previous" onclick="Store.scrollTestimonials(-1)"><svg viewBox="0 0 92.5 37.3" width="46" height="18" fill="currentColor"><path d="M72.472 0L71.063 1.409L87.303 17.649H0V19.643H87.3L71.06 35.883L72.469 37.293L91.115 18.646L72.472 0Z"/></svg></button>
@@ -228,43 +714,56 @@
     </section>
   </main>
 
-  <footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <img src="/assets/images/nav23.svg" alt="Infinity Frames" width="150" height="40">
-      </div>
-      <div class="footer-columns">
-        <div class="footer-col">
-          <p>Main Menu</p>
+  <footer class="ftr">
+  <div class="ftr-inner">
+    <div class="ftr-top">
+      <div class="ftr-cols">
+        <div class="ftr-col">
+          <p class="ftr-col-title">Main Menu</p>
           <a href="/">Home</a>
           <a href="/collections/new-drops">New Drops</a>
           <a href="/collections/all">All Posters</a>
-          <a href="#">Collections</a>
+          <a href="/collections/">Collections</a>
         </div>
-        <div class="footer-col">
-          <p>Featured Links</p>
+        <div class="ftr-col">
+          <p class="ftr-col-title">Featured Links</p>
           <a href="/privacy/">Privacy Policy</a>
-          <a href="/terms/">Terms & Conditions</a>
+          <a href="/terms/">Terms &amp; Conditions</a>
+          <a href="/blog/">Blog</a>
         </div>
-        <div class="footer-col">
-          <p>Footer Menu</p>
+        <div class="ftr-col">
+          <p class="ftr-col-title">Footer Menu</p>
           <a href="/search/">Search</a>
         </div>
-        <div class="footer-col">
-          <p>Let's be social</p>
-          <div class="footer-social">
-            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
-            <a href="https://wa.me/971503909766" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+      </div>
+      <div class="ftr-side">
+        <div class="ftr-card">
+          <p class="ftr-card-title">Sign up for new drops</p>
+          <div class="ftr-form">
+            <input type="email" placeholder="Email" aria-label="Email">
+            <button type="button">Join</button>
+          </div>
+        </div>
+        <div class="ftr-follow">
+          <span class="ftr-follow-label">Follow us</span>
+          <div class="ftr-social">
+            <a href="https://www.instagram.com/infinityframesae/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://www.tiktok.com/@infinityframesae" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+            <a href="https://wa.me/971503909766" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
           </div>
         </div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; 2023, INFINITY FRAMES</span>
-      <div class="footer-newsletter">
-        <input type="email" placeholder="Email">
-        <button type="button">Join</button>
+    <div class="ftr-word-wrap">
+      <svg class="ftr-word" viewBox="0 0 1000 169" role="img" aria-label="Infinity Frames">
+        <text x="500" y="124" text-anchor="middle" textLength="980" lengthAdjust="spacingAndGlyphs">Infinity Frames</text>
+      </svg>
+    </div>
+    <div class="ftr-bottom">
+      <span>&copy; 2026, INFINITY FRAMES</span>
+      <div class="ftr-legal">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
       </div>
     </div>
   </div>
@@ -283,7 +782,7 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="/assets/js/app.js?v=9"></script>
+  <script src="/assets/js/app.js?v=11"></script>
   <script>
     document.getElementById('hamburger').addEventListener('click', () => {
       const menu = document.getElementById('mobile-menu');
@@ -380,7 +879,5 @@
     </span>
   </a>
 
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4YL1GQRSX6");</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4YL1GQRSX6"></script>
 </body>
 </html>

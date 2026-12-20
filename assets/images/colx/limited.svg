@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#15171a"/>
+      <stop offset="1" stop-color="#22252a"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf3d0" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#fdf3d0" stop-opacity=".05"/>
+    </linearGradient>
+    <radialGradient id="spot" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff6dc" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff6dc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8c65a"/>
+      <stop offset=".5" stop-color="#b8860b"/>
+      <stop offset="1" stop-color="#8a6a1f"/>
+    </linearGradient>
+    <filter id="b20" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="b8" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="b3" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="b2" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <!-- wall panels (subtle, soft) -->
+  <g stroke="#2c3036" stroke-width="3" fill="none" opacity=".7" filter="url(#b2)">
+    <rect x="40" y="40" width="220" height="360"/>
+    <rect x="540" y="40" width="220" height="360"/>
+  </g>
+  <!-- wall glow around the exhibit -->
+  <ellipse cx="400" cy="270" rx="300" ry="230" fill="#fdf3d0" opacity=".1" filter="url(#b20)"/>
+  <!-- spotlight fixture -->
+  <g transform="translate(400,52)">
+    <rect x="-26" y="-4" width="52" height="34" rx="8" fill="#0d0f11"/>
+    <rect x="-16" y="30" width="32" height="10" rx="4" fill="#1a1d20"/>
+    <circle cx="0" cy="40" r="38" fill="url(#spot)"/>
+  </g>
+  <!-- volumetric light cone (soft) -->
+  <path d="M378 66 L422 66 L568 470 L232 470 Z" fill="url(#cone)" opacity=".8" filter="url(#b20)"/>
+  <!-- dust motes: soft halos + crisp cores -->
+  <g fill="#fdf3d0" opacity=".5" filter="url(#b8)">
+    <circle cx="356" cy="150" r="7"/><circle cx="430" cy="190" r="6"/>
+    <circle cx="390" cy="240" r="7"/><circle cx="460" cy="300" r="6"/>
+    <circle cx="336" cy="320" r="6"/><circle cx="416" cy="360" r="7"/>
+  </g>
+  <g fill="#fdf3d0">
+    <circle cx="356" cy="150" r="3" opacity=".9"/><circle cx="430" cy="190" r="2.4" opacity=".7"/>
+    <circle cx="390" cy="240" r="3" opacity=".8"/><circle cx="460" cy="300" r="2.4" opacity=".6"/>
+    <circle cx="336" cy="320" r="2.6" opacity=".7"/><circle cx="416" cy="360" r="3" opacity=".6"/>
+    <circle cx="480" cy="150" r="2" opacity=".6"/><circle cx="316" cy="210" r="2" opacity=".6"/>
+  </g>
+  <!-- ornate empty frame -->
+  <g transform="translate(400,268)">
+    <rect x="-150" y="-158" width="300" height="316" rx="6" fill="url(#spot)" opacity=".5"/>
+    <rect x="-134" y="-142" width="268" height="284" rx="4" fill="url(#gold)"/>
+    <rect x="-124" y="-132" width="248" height="264" rx="3" fill="#6b5315"/>
+    <rect x="-116" y="-124" width="232" height="248" fill="url(#gold)"/>
+    <rect x="-104" y="-112" width="208" height="224" fill="#58430f"/>
+    <rect x="-96" y="-104" width="192" height="208" fill="url(#gold)"/>
+    <g fill="#f0d98a">
+      <circle cx="-134" cy="-142" r="9"/><circle cx="134" cy="-142" r="9"/>
+      <circle cx="-134" cy="142" r="9"/><circle cx="134" cy="142" r="9"/>
+    </g>
+    <rect x="-84" y="-92" width="168" height="184" fill="#101215"/>
+    <rect x="-84" y="-92" width="168" height="184" fill="url(#spot)" opacity=".18"/>
+    <path d="M-84 -20 L84 -60 L84 -30 L-84 10 Z" fill="#fdf3d0" opacity=".07" filter="url(#b3)"/>
+  </g>
+  <!-- floor -->
+  <rect x="0" y="470" width="800" height="130" fill="#14161a"/>
+  <ellipse cx="400" cy="482" rx="320" ry="52" fill="url(#spot)" opacity=".35" filter="url(#b8)"/>
+  <!-- velvet rope posts -->
+  <g>
+    <g transform="translate(216,470)">
+      <rect x="-5" y="-118" width="10" height="118" fill="#2a2d31"/>
+      <ellipse cx="0" cy="-124" rx="14" ry="12" fill="url(#gold)"/>
+      <ellipse cx="0" cy="0" rx="26" ry="10" fill="#22252a"/>
+      <ellipse cx="0" cy="-2" rx="26" ry="10" fill="#2c3036"/>
+    </g>
+    <g transform="translate(584,470)">
+      <rect x="-5" y="-118" width="10" height="118" fill="#2a2d31"/>
+      <ellipse cx="0" cy="-124" rx="14" ry="12" fill="url(#gold)"/>
+      <ellipse cx="0" cy="0" rx="26" ry="10" fill="#22252a"/>
+      <ellipse cx="0" cy="-2" rx="26" ry="10" fill="#2c3036"/>
+    </g>
+    <path d="M216 -126 Q400 -40 584 -126" stroke="#8a2c2c" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M216 -130 Q400 -46 584 -130" stroke="#b04545" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+    <!-- rope contact shadows -->
+    <ellipse cx="216" cy="4" rx="30" ry="10" fill="#000" opacity=".4" filter="url(#b8)"/>
+    <ellipse cx="584" cy="4" rx="30" ry="10" fill="#000" opacity=".4" filter="url(#b8)"/>
+  </g>
+  <!-- foreground shadow -->
+  <path d="M0 600 L0 540 Q400 500 800 540 L800 600 Z" fill="#000" opacity=".35" filter="url(#b20)"/>
+</svg>
