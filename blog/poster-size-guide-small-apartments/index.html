@@ -151,6 +151,7 @@
 /* ===== POST - co.bo editorial layout ===== */
 @font-face{font-family:'Oddval Variable';src:url('../../assets/fonts/oddval-variable.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:swap}
 @font-face{font-family:'Top Luxury';src:url('../../assets/fonts/topluxury.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+.od1{font-family:var(--font-body);font-weight:400}
 body{background:#D5D0CA}
 .header-wrap{background:#D5D0CA;border-bottom-color:transparent}
 .menu-header{background:#D5D0CA}
@@ -325,5 +326,6 @@ body{background:#D5D0CA}
     </span>
   </a>
 
+<script>(function(){var sel='.cb-date,.cb-giant,.cb-sub,.bp-title,.bp-kicker,.bp-meta';document.querySelectorAll(sel).forEach(function(el){var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n,job=[];while(n=w.nextNode()){var c=n.parentNode.getAttribute?n.parentNode.getAttribute('class')||'':'';if(n.nodeValue.indexOf('1')>-1&&c.indexOf('od1')<0)job.push(n)}job.forEach(function(n){var f=document.createDocumentFragment();n.nodeValue.split('1').forEach(function(p,i){if(i){var s=document.createElement('span');s.className='od1';s.textContent='1';f.appendChild(s)}if(p)f.appendChild(document.createTextNode(p))});n.parentNode.replaceChild(f,n)})})})()</script>
 </body>
 </html>
