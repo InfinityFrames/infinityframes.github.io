@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=42">
+<link rel="stylesheet" href="/assets/css/style.css?v=48">
   <style>
     .account-layout{display:flex;max-width:1200px;margin:0 auto;padding:60px 40px;gap:60px;min-height:60vh}
     .account-sidebar{flex-shrink:0;width:200px}
@@ -46,9 +46,8 @@
       .orders-empty{flex-direction:column;gap:16px;text-align:center}
     }
   </style>
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4YL1GQRSX6"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4YL1GQRSX6");</script>
+<!-- Google Tag Manager (loads after cookie consent) -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied"});(function(){var load=function(){if(window.__gtmLoaded)return;window.__gtmLoaded=1;gtag("consent","update",{ad_storage:"granted",ad_user_data:"granted",ad_personalization:"granted",analytics_storage:"granted"});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id=GTM-N7NT95BH";document.head.appendChild(s);};try{if(localStorage.getItem("cookies-accepted")==="true")load();}catch(e){}document.addEventListener("click",function(e){var t=e.target;var el=t&&t.closest?t.closest("#cookie-accept"):null;if(el){try{localStorage.setItem("cookies-accepted","true");}catch(e){}load();}},true);})();</script>
 <style>
 /* ===== Fathom-style footer - home page only (design proposal) ===== */
 .ftr{background:var(--color-footer);color:#fff;padding:64px 24px 34px;font-family:var(--font-body)}
@@ -103,7 +102,7 @@
     <header class="header">
       <button class="hamburger" aria-label="Menu" id="hamburger"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-hamburger" viewBox="0 0 18 16"><path fill="currentColor" d="M1 .5a.5.5 0 1 0 0 1h15.71a.5.5 0 0 0 0-1zM.5 8a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1A.5.5 0 0 1 .5 8m0 7a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1a.5.5 0 0 1-.5-.5"></path></svg></button>
       <button class="mobile-close" aria-label="Close menu"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z" fill="currentColor"/></svg></button>
-      <div class="logo"><a href="/"><img src="/assets/images/nav22.svg" alt="Infinity Frames" width="120" height="28"></a></div>
+      <div class="logo"><a href="/"><img draggable="false" src="/assets/images/nav22.svg" alt="Infinity Frames" width="120" height="28"></a></div>
       <nav class="nav-desktop" id="nav-desktop">
         <a href="/">Home</a>
         <a href="/collections/all">ALL POSTERS</a>
@@ -133,7 +132,7 @@
   <div class="menu-header" id="menu-header">
     <header class="header">
       <button class="menu-close" id="menu-close" aria-label="Close menu"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z" fill="currentColor"/></svg></button>
-      <div class="logo"><a href="/"><img src="/assets/images/nav22.svg" alt="Infinity Frames" width="120" height="28"></a></div>
+      <div class="logo"><a href="/"><img draggable="false" src="/assets/images/nav22.svg" alt="Infinity Frames" width="120" height="28"></a></div>
       <div class="header-icons">
         <a href="/search/" class="header-icon" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></a>
         <a href="/account/" class="header-icon" aria-label="Account"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
@@ -251,7 +250,7 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="/assets/js/app.js?v=11"></script>
+  <script src="/assets/js/app.js?v=18"></script>
   <script type="module">
     import { requireAuth, getUserOrders, handleSignOut as fbSignOut } from '/assets/js/account.js';
 
@@ -277,7 +276,7 @@
           '<div class="order-card-header"><span class="order-card-id">#' + esc(o.id) + '</span><span class="order-card-status ' + status + '">' + status + '</span></div>' +
           '<div class="order-card-items">' + items + '</div>' +
           '<div class="order-card-date">' + (o.createdAt && !isNaN(new Date(o.createdAt)) ? new Date(o.createdAt).toLocaleDateString() : '') + '</div>' +
-          '<div class="order-card-total"><img class="cur" src="/assets/images/icons/UAE_Dirham_Symbol.svg" alt="AED"> ' + total + '</div>' +
+          '<div class="order-card-total">AED ' + total + '</div>' +
         '</div>';
       }).join('') + '</div>';
     }

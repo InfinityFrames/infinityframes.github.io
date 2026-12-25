@@ -4,7 +4,6 @@
       "id": "mercedes-amg-gtr",
       "name": "MERCEDES AMG GT R",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -39,7 +38,6 @@
       "id": "ferrari-812-gts",
       "name": "FERRARI 812 GTS - MANSORY STALLONE TEMPESTA NERA",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars"
@@ -73,7 +71,6 @@
       "id": "lotus-emira",
       "name": "Lotus Emira V6 First Edition",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars"
@@ -107,7 +104,6 @@
       "id": "ferrari-308-gts",
       "name": "Ferrari 308 GTS",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars"
@@ -141,7 +137,6 @@
       "id": "rolls-royce-spirit-of-ecstasy",
       "name": "ROLLS ROYCE - SPIRIT OF ECSTASY",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars"
@@ -175,7 +170,6 @@
       "id": "what-if-it-all-works-out",
       "name": "WHAT IF IT ALL WORKS OUT?",
       "price": 69,
-      "oldPrice": 99,
       "category": "Motivational",
       "collections": [
         "limited-pieces"
@@ -209,7 +203,6 @@
       "id": "he-knows-what-lies-in-hearts",
       "name": "HE KNOWS WELL WHAT LIES IN THE HEARTS",
       "price": 69,
-      "oldPrice": 99,
       "category": "Islamic",
       "collections": [
         "islamic-quotes"
@@ -243,7 +236,6 @@
       "id": "neymar-jr",
       "name": "NEYMAR JR - BARCELONA LEGACY",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -277,7 +269,6 @@
       "id": "ronaldo-calma",
       "name": "CRISTIANO RONALDO - CALMA",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -311,7 +302,6 @@
       "id": "messi-goat",
       "name": "LIONEL MESSI - GREATEST OF ALL TIME",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -345,7 +335,6 @@
       "id": "ronaldo-manutd",
       "name": "CRISTIANO RONALDO - MANCHESTER UNITED /7",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -379,7 +368,6 @@
       "id": "ronaldo-goat-shadow",
       "name": "CRISTIANO RONALDO - GOAT",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -413,7 +401,6 @@
       "id": "audi-sport-f1",
       "name": "AUDI SPORT - F1 TEAM",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -448,7 +435,6 @@
       "id": "cadillac-f1",
       "name": "CADILLAC - F1 TEAM",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -483,7 +469,6 @@
       "id": "ferrari-f1",
       "name": "FERRARI - F1 TEAM",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -518,7 +503,6 @@
       "id": "mclaren-f1",
       "name": "MCLAREN - F1 TEAM",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -553,7 +537,6 @@
       "id": "mercedes-f1",
       "name": "MERCEDES AMG PETRONAS - F1 TEAM",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -588,7 +571,6 @@
       "id": "redbull-racing-f1",
       "name": "RED BULL RACING - F1 TEAM",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -623,7 +605,6 @@
       "id": "uae-air-force",
       "name": "UAE AIR FORCE - F-16 FIGHTER JETS",
       "price": 69,
-      "oldPrice": 99,
       "category": "UAE",
       "collections": [
         "limited-pieces"
@@ -657,7 +638,6 @@
       "id": "sheikh-mohammed-jets",
       "name": "SHEIKH MOHAMMED BIN ZAYED - TRIBUTE",
       "price": 69,
-      "oldPrice": 99,
       "category": "UAE",
       "collections": [
         "sheikhs",
@@ -692,7 +672,6 @@
       "id": "sheikh-mohammed-portrait",
       "name": "SHEIKH MOHAMMED BIN ZAYED - PORTRAIT",
       "price": 69,
-      "oldPrice": 99,
       "category": "UAE",
       "collections": [
         "sheikhs",
@@ -727,7 +706,6 @@
       "id": "sheikh-zayed",
       "name": "SHEIKH ZAYED BIN SULTAN - FOUNDING FATHER",
       "price": 69,
-      "oldPrice": 99,
       "category": "UAE",
       "collections": [
         "sheikhs",
@@ -762,7 +740,6 @@
       "id": "sheikh-mohammed-office",
       "name": "SHEIKH MOHAMMED BIN ZAYED - LEADERSHIP",
       "price": 69,
-      "oldPrice": 99,
       "category": "UAE",
       "collections": [
         "sheikhs",
@@ -797,7 +774,6 @@
       "id": "aston-martin-f1",
       "name": "ASTON MARTIN - F1 TEAM",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -822,7 +798,6 @@
       "id": "haas-f1",
       "name": "HAAS - F1 TEAM",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -847,7 +822,6 @@
       "id": "williams-f1",
       "name": "WILLIAMS - F1 TEAM",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -872,7 +846,6 @@
       "id": "zidane",
       "name": "ZINEDINE ZIDANE - JUVENTUS #21",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -896,7 +869,6 @@
       "id": "vini-jr",
       "name": "VINICIUS JR - BRAZIL #20",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -920,7 +892,6 @@
       "id": "ronaldinho",
       "name": "RONALDINHO - BRAZIL #10",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -944,7 +915,6 @@
       "id": "messi-profile",
       "name": "LIONEL MESSI - ARGENTINA #10",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -968,7 +938,6 @@
       "id": "mbappe",
       "name": "KYLIAN MBAPPE - FRANCE #7",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -992,7 +961,6 @@
       "id": "leao",
       "name": "RAFAEL LEAO - PORTUGAL #17",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -1016,7 +984,6 @@
       "id": "cr7-portugal",
       "name": "CRISTIANO RONALDO - PORTUGAL #7",
       "price": 69,
-      "oldPrice": 99,
       "category": "Sports",
       "collections": [
         "sports"
@@ -1040,7 +1007,6 @@
       "id": "travis-scott-astroworld",
       "name": "TRAVIS SCOTT - ASTROWORLD",
       "price": 69,
-      "oldPrice": 99,
       "category": "Music",
       "collections": [
         "music"
@@ -1064,7 +1030,6 @@
       "id": "mercedes-amg-g63",
       "name": "MERCEDES-AMG G 63",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -1099,7 +1064,6 @@
       "id": "nissan-patrol-2026",
       "name": "NISSAN PATROL 2026",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -1134,7 +1098,6 @@
       "id": "porsche-911-gt3",
       "name": "PORSCHE 911 GT3",
       "price": 69,
-      "oldPrice": 99,
       "category": "Cars",
       "collections": [
         "cars",
@@ -1164,6 +1127,149 @@
       "materials": "Premium archival print on 250gsm matte paper. Frame: Solid wood with a black finish. Front panel: Crystal-clear glass.",
       "shipping": "Orders are processed within 1-2 business days. Delivery across the UAE takes 5-7 business days. Free delivery on orders over 349 AED.",
       "care": "Wipe the frame with a soft dry cloth. Avoid using harsh chemicals or abrasive materials. For glass cleaning, use a standard glass cleaner on a microfibre cloth."
+    },
+    {
+      "id": "old-trafford-stadium",
+      "name": "OLD TRAFFORD STADIUM",
+      "price": 69,
+      "category": "Sports",
+      "collections": [
+        "sports",
+        "new-drops"
+      ],
+      "image": "old-trafford-stadium.webp",
+      "images": [
+        "old-trafford-stadium.webp"
+      ],
+      "description": "Old Trafford Stadium framed poster with the Theatre of Dreams headline, full stadium photo, club crest and the stadium facts bar.",
+      "featured": true,
+      "details": "The Old Trafford Stadium poster shows the home ground of Manchester United, opened in 1910 with a seating capacity of over 74,000 spectators in Manchester, UK. Clean type layout with stadium photo, description block and fact strip.",
+      "materials": "Premium archival print on 250gsm matte paper. Frame: Solid wood with a black finish. Front panel: Crystal-clear glass.",
+      "shipping": "Orders are processed within 1-2 business days. Delivery across the UAE takes 3-6 business days.",
+      "sizes": [
+        "A4",
+        "30x40",
+        "A3",
+        "A2",
+        "A1"
+      ],
+      "inStock": true
+    },
+    {
+      "price": 69,
+      "category": "UAE",
+      "collections": [
+        "sheikhs",
+        "limited-pieces",
+        "new-drops"
+      ],
+      "featured": true,
+      "inStock": true,
+      "sizes": [
+        "A4",
+        "30x40",
+        "A3",
+        "A2",
+        "A1"
+      ],
+      "images": [
+        "sheikh-zayed-sultan-portrait.webp"
+      ],
+      "materials": "Premium archival print on 250gsm matte paper. Frame: Solid wood with a black finish. Front panel: Crystal-clear glass.",
+      "shipping": "Orders are processed within 1-2 business days. Delivery across the UAE takes 3-6 business days.",
+      "care": "Wipe the frame with a soft dry cloth. Avoid using harsh chemicals or abrasive materials. For glass cleaning, use a standard glass cleaner on a microfibre cloth.",
+      "id": "sheikh-zayed-sultan-portrait",
+      "name": "SHEIKH ZAYED BIN SULTAN AL NAHYAN - PORTRAIT",
+      "image": "sheikh-zayed-sultan-portrait.webp",
+      "description": "Close-up black and white framed portrait of Sheikh Zayed bin Sultan Al Nahyan, the founding father of the UAE.",
+      "details": "An intimate close-up portrait of Sheikh Zayed bin Sultan Al Nahyan, founder of the United Arab Emirates, drawn in fine monochrome pencil detail and framed in solid black wood."
+    },
+    {
+      "price": 69,
+      "category": "UAE",
+      "collections": [
+        "sheikhs",
+        "limited-pieces",
+        "new-drops"
+      ],
+      "featured": true,
+      "inStock": true,
+      "sizes": [
+        "A4",
+        "30x40",
+        "A3",
+        "A2",
+        "A1"
+      ],
+      "images": [
+        "sheikh-hamdan-portrait.webp"
+      ],
+      "materials": "Premium archival print on 250gsm matte paper. Frame: Solid wood with a black finish. Front panel: Crystal-clear glass.",
+      "shipping": "Orders are processed within 1-2 business days. Delivery across the UAE takes 3-6 business days.",
+      "care": "Wipe the frame with a soft dry cloth. Avoid using harsh chemicals or abrasive materials. For glass cleaning, use a standard glass cleaner on a microfibre cloth.",
+      "id": "sheikh-hamdan-portrait",
+      "name": "SHEIKH HAMDAN BIN MOHAMMED BIN RASHID AL MAKTOUM - PORTRAIT",
+      "image": "sheikh-hamdan-portrait.webp",
+      "description": "Black and white framed portrait of Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, Crown Prince of Dubai.",
+      "details": "A sharp monochrome portrait of Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, Crown Prince of Dubai, rendered in soft pencil detail and framed in solid black wood."
+    },
+    {
+      "price": 69,
+      "category": "UAE",
+      "collections": [
+        "sheikhs",
+        "limited-pieces",
+        "new-drops"
+      ],
+      "featured": true,
+      "inStock": true,
+      "sizes": [
+        "A4",
+        "30x40",
+        "A3",
+        "A2",
+        "A1"
+      ],
+      "images": [
+        "sheikh-mohammed-bin-zayed-portrait.webp"
+      ],
+      "materials": "Premium archival print on 250gsm matte paper. Frame: Solid wood with a black finish. Front panel: Crystal-clear glass.",
+      "shipping": "Orders are processed within 1-2 business days. Delivery across the UAE takes 3-6 business days.",
+      "care": "Wipe the frame with a soft dry cloth. Avoid using harsh chemicals or abrasive materials. For glass cleaning, use a standard glass cleaner on a microfibre cloth.",
+      "id": "sheikh-mohammed-bin-zayed-portrait",
+      "name": "SHEIKH MOHAMMED BIN ZAYED AL NAHYAN - PORTRAIT",
+      "image": "sheikh-mohammed-bin-zayed-portrait.webp",
+      "description": "Front-on black and white framed portrait of Sheikh Mohammed bin Zayed Al Nahyan, President of the UAE.",
+      "details": "A classic front-on portrait of Sheikh Mohammed bin Zayed Al Nahyan, drawn in detailed monochrome pencil work and framed in solid black wood."
+    },
+    {
+      "price": 69,
+      "category": "UAE",
+      "collections": [
+        "sheikhs",
+        "limited-pieces",
+        "new-drops"
+      ],
+      "featured": true,
+      "inStock": true,
+      "sizes": [
+        "A4",
+        "30x40",
+        "A3",
+        "A2",
+        "A1"
+      ],
+      "images": [
+        "sheikh-khalifa-portrait.webp"
+      ],
+      "materials": "Premium archival print on 250gsm matte paper. Frame: Solid wood with a black finish. Front panel: Crystal-clear glass.",
+      "shipping": "Orders are processed within 1-2 business days. Delivery across the UAE takes 3-6 business days.",
+      "care": "Wipe the frame with a soft dry cloth. Avoid using harsh chemicals or abrasive materials. For glass cleaning, use a standard glass cleaner on a microfibre cloth.",
+      "id": "sheikh-khalifa-portrait",
+      "name": "SHEIKH KHALIFA BIN ZAYED AL NAHYAN - PORTRAIT",
+      "image": "sheikh-khalifa-portrait.webp",
+      "description": "Black and white framed portrait of Sheikh Khalifa bin Zayed Al Nahyan, former President of the UAE.",
+      "details": "A respectful monochrome portrait of Sheikh Khalifa bin Zayed Al Nahyan, drawn in fine pencil detail and framed in solid black wood."
     }
   ]
 }

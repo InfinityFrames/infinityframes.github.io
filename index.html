@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@300;400;500;600;700&family=Readex+Pro:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=42">
+<link rel="stylesheet" href="/assets/css/style.css?v=48">
 <style>
 
 /* collections mosaic (added back — uses your existing tokens) */
@@ -58,6 +58,7 @@
 .col-loop.js.in .col-loop-item:nth-child(6n+6){animation-delay:.25s}
 .col-loop-mark{display:flex;align-items:center;justify-content:center;height:88px;color:#111;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
 .col-loop-mark svg{width:88px;height:88px;display:block;pointer-events:none}
+ .col-loop-item[href="/collections/cars"] .col-loop-mark svg{width:120px}
 .col-loop-item:hover .col-loop-mark{transform:translateY(-5px) scale(1.12)}
 .col-loop-item:focus-visible{outline:none}
 .col-loop-item:focus-visible .col-loop-mark{outline:2px solid #171717;outline-offset:4px;border-radius:8px}
@@ -65,6 +66,7 @@
 .col-loop-item:hover .col-loop-label{color:#111}
 @media(max-width:767px){
   .col-loop-mark svg{width:68px;height:68px}
+  .col-loop-item[href="/collections/cars"] .col-loop-mark svg{width:92px}
   .col-loop-mark{height:68px}
   .col-loop-section{padding:28px 0 32px}
   .col-loop-item{margin-right:22px;gap:7px}
@@ -124,20 +126,23 @@
 .hero h1{font-family:'Oddval Variable',var(--font-heading)}
 .od1{font-family:var(--font-body);font-weight:400}
 .cookie-banner-title{font-family:'Oddval Variable',var(--font-body)}
-</style>
+
+    @font-face{font-family:'DIN Next LT Arabic';src:url('/assets/fonts/DINNextLTArabic-Regular-3.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+    @font-face{font-family:'DIN Next LT Arabic';src:url('/assets/fonts/DINNextLTArabic-Bold-4.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+  @font-face{font-family:'Noto Music Symbols';src:url('/assets/fonts/noto-music-symbols.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+  </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Infinity Frames","url":"https://infinityframes.store/","logo":"https://infinityframes.store/assets/images/nav22.svg","sameAs":["https://www.instagram.com/infinityframesae/"],"contactPoint":{"@type":"ContactPoint","email":"info.infinityframes@gmail.com","telephone":"+971-50-390-9766","contactType":"customer service","availableLanguage":["English","Arabic"]}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Infinity Frames","url":"https://infinityframes.store/","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://infinityframes.store/search/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Bestsellers","itemListElement":[{"@type":"ListItem","position":1,"name":"FERRARI 812 GTS - MANSORY STALLONE TEMPESTA NERA","url":"https://infinityframes.store/products/ferrari-812-gts/","image":"https://infinityframes.store/assets/images/Porducts/ferrari-812-gts.webp"},{"@type":"ListItem","position":2,"name":"LIONEL MESSI - GREATEST OF ALL TIME","url":"https://infinityframes.store/products/messi-goat/","image":"https://infinityframes.store/assets/images/Porducts/messi-goat.webp"},{"@type":"ListItem","position":3,"name":"CRISTIANO RONALDO - GOAT","url":"https://infinityframes.store/products/ronaldo-goat-shadow/","image":"https://infinityframes.store/assets/images/Porducts/ronaldo-goat-shadow.webp"},{"@type":"ListItem","position":4,"name":"ROLLS ROYCE - SPIRIT OF ECSTASY","url":"https://infinityframes.store/products/rolls-royce-spirit-of-ecstasy/","image":"https://infinityframes.store/assets/images/Porducts/rolls-royce-spirit-of-ecstasy.webp"}]}</script>
 
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4YL1GQRSX6"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4YL1GQRSX6");</script>
+<!-- Google Tag Manager (loads after cookie consent) -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied"});(function(){var load=function(){if(window.__gtmLoaded)return;window.__gtmLoaded=1;gtag("consent","update",{ad_storage:"granted",ad_user_data:"granted",ad_personalization:"granted",analytics_storage:"granted"});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id=GTM-N7NT95BH";document.head.appendChild(s);};try{if(localStorage.getItem("cookies-accepted")==="true")load();}catch(e){}document.addEventListener("click",function(e){var t=e.target;var el=t&&t.closest?t.closest("#cookie-accept"):null;if(el){try{localStorage.setItem("cookies-accepted","true");}catch(e){}load();}},true);})();</script>
 </head>
 <body class="has-hero">
   <div class="header-wrap">
     <header class="header">
       <button class="hamburger" aria-label="Menu" id="hamburger"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-hamburger" viewBox="0 0 18 16"><path fill="currentColor" d="M1 .5a.5.5 0 1 0 0 1h15.71a.5.5 0 0 0 0-1zM.5 8a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1A.5.5 0 0 1 .5 8m0 7a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1a.5.5 0 0 1-.5-.5"></path></svg></button>
-      <div class="logo"><a href="/"><img class="logo-top" src="/assets/images/nav23.svg" alt="Infinity Frames" width="120" height="28"><img class="logo-scrolled" src="/assets/images/nav22.svg" alt="Infinity Frames" width="120" height="28"></a></div>
+      <div class="logo"><a href="/"><img draggable="false" class="logo-top" src="/assets/images/nav23.svg" alt="Infinity Frames" width="120" height="28"><img draggable="false" class="logo-scrolled" src="/assets/images/nav22.svg" alt="Infinity Frames" width="120" height="28"></a></div>
       <nav class="nav-desktop" id="nav-desktop">
         <a href="/">Home</a>
         <a href="/collections/all">ALL POSTERS</a>
@@ -165,7 +170,7 @@
   <div class="menu-header" id="menu-header">
     <header class="header">
       <button class="menu-close" id="menu-close" aria-label="Close menu"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z" fill="currentColor"/></svg></button>
-      <div class="logo"><a href="/"><img src="/assets/images/nav22.svg" alt="Infinity Frames" width="120" height="28"></a></div>
+      <div class="logo"><a href="/"><img draggable="false" src="/assets/images/nav22.svg" alt="Infinity Frames" width="120" height="28"></a></div>
       <div class="header-icons">
         <a href="/search/" class="header-icon" aria-label="Search">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -282,146 +287,60 @@
           </a>
 
                               <a class="col-loop-item" draggable="false" href="/collections/cars">
-            <span class="col-loop-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" aria-hidden="true">
+            <span class="col-loop-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" aria-hidden="true">
   <defs>
-    <radialGradient id="tireFill" cx="36%" cy="30%" r="72%">
-      <stop offset="0%" stop-color="#3F3F46" />
-      <stop offset="55%" stop-color="#18181B" />
-      <stop offset="100%" stop-color="#09090B" />
+    <linearGradient id="luxuryCarFill" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#333031" />
+      <stop offset="45%" stop-color="#191718" />
+      <stop offset="100%" stop-color="#080708" />
+    </linearGradient>
+    <radialGradient id="carFloorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.18" />
+      <stop offset="65%" stop-color="#000000" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="rimSilverFill" cx="36%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="55%" stop-color="#E4E4E7" />
-      <stop offset="100%" stop-color="#9CA3AF" />
-    </radialGradient>
-    <path id="spokeCutout" d="M 232,168 L 214,88 A 164,164 0 0,1 322,116 L 270,178 Q 250,164 232,168 Z" />
-    <mask id="fiveSpokeMask">
-      <rect width="500" height="500" fill="black" />
-      <circle cx="242" cy="245" r="222" fill="white" />
-      <use href="#spokeCutout" transform="translate(-8, -5) rotate(0 250 250)" fill="black" />
-      <use href="#spokeCutout" transform="translate(-8, -5) rotate(72 250 250)" fill="black" />
-      <use href="#spokeCutout" transform="translate(-8, -5) rotate(144 250 250)" fill="black" />
-      <use href="#spokeCutout" transform="translate(-8, -5) rotate(216 250 250)" fill="black" />
-      <use href="#spokeCutout" transform="translate(-8, -5) rotate(288 250 250)" fill="black" />
-    </mask>
   </defs>
-
-  <circle cx="258" cy="253" r="222" fill="#A1A1AA" fill-opacity="0.42" mask="url(#fiveSpokeMask)" />
-
-  <g mask="url(#fiveSpokeMask)">
-    <circle cx="242" cy="245" r="222" fill="url(#tireFill)" />
-    <circle cx="242" cy="245" r="184" fill="url(#rimSilverFill)" />
-  </g>
-
-  <g stroke="#111113" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <circle cx="242" cy="245" r="222" />
-    <circle cx="242" cy="245" r="184" />
-
-    <use href="#spokeCutout" transform="translate(-8, -5) rotate(0 250 250)" />
-    <use href="#spokeCutout" transform="translate(-8, -5) rotate(72 250 250)" />
-    <use href="#spokeCutout" transform="translate(-8, -5) rotate(144 250 250)" />
-    <use href="#spokeCutout" transform="translate(-8, -5) rotate(216 250 250)" />
-    <use href="#spokeCutout" transform="translate(-8, -5) rotate(288 250 250)" />
-
-    <circle cx="242" cy="245" r="24" fill="#18181B" />
-  </g>
-
-  <g fill="#111113">
-    <circle cx="242" cy="201" r="5" transform="rotate(-21 242 245)" />
-    <circle cx="242" cy="201" r="5" transform="rotate(51 242 245)" />
-    <circle cx="242" cy="201" r="5" transform="rotate(123 242 245)" />
-    <circle cx="242" cy="201" r="5" transform="rotate(195 242 245)" />
-    <circle cx="242" cy="201" r="5" transform="rotate(267 242 245)" />
+  <ellipse cx="500" cy="382" rx="410" ry="14" fill="url(#carFloorShadow)" />
+  <g fill="url(#luxuryCarFill)">
+    <path d="M 56 322 C 56 290, 66 266, 79 252 L 78 212 C 88 226, 108 223, 140 212 C 250 174, 364 138, 476 140 C 562 141, 630 168, 684 205 L 650 212 C 596 182, 534 165, 464 164 C 388 163, 316 183, 252 211 C 298 231, 328 265, 344 292 L 642 308 L 642 313 L 326 313 C 305 274, 261 226, 195 226 C 122 226, 72 275, 56 322 Z" />
+    <path d="M 67 322 C 84 275, 134 244, 195 244 C 253 244, 297 275, 315 313 L 292 313 C 275 281, 239 255, 195 255 C 147 255, 113 281, 103 322 Z" />
+    <path d="M 109 362 C 109 306, 147 264, 195 264 C 243 264, 281 306, 281 362 C 276 319, 240 284, 195 284 C 150 284, 114 319, 109 362 Z" />
+    <path d="M 378 231 C 432 245, 488 246, 548 233 C 618 217, 694 205, 774 215 C 846 224, 902 251, 938 282 L 944 331 C 922 309, 892 293, 858 285 L 895 278 C 852 255, 794 241, 728 239 C 662 237, 602 249, 546 259 C 482 269, 426 257, 378 231 Z" />
+    <path d="M 822 290 C 864 296, 898 310, 926 331 L 840 331 C 838 316, 832 302, 822 290 Z" />
+    <path d="M 659 362 C 659 306, 697 264, 745 264 C 793 264, 831 306, 831 362 C 826 319, 790 284, 745 284 C 700 284, 664 319, 659 362 Z" />
   </g>
 </svg></span>
             <span class="col-loop-label">Cars</span>
           </a>
 
                               <a class="col-loop-item" draggable="false" href="/collections/music">
-            <span class="col-loop-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" aria-hidden="true">
+            <span class="col-loop-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 128 128" aria-hidden="true">
   <defs>
-    <linearGradient id="smoothArchGrad" x1="20%" y1="0%" x2="80%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="48%" stop-color="#E4E4E7" />
-      <stop offset="85%" stop-color="#A1A1AA" />
-      <stop offset="100%" stop-color="#71717A" />
+    <linearGradient id="clefChrome" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#484848" />
+      <stop offset="35%" stop-color="#141414" />
+      <stop offset="100%" stop-color="#000000" />
     </linearGradient>
-
-    <linearGradient id="innerBandGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#3F3F46" />
-      <stop offset="100%" stop-color="#18181B" />
+    <linearGradient id="clefEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#757575" />
+      <stop offset="50%" stop-color="#111111" />
+      <stop offset="100%" stop-color="#000000" />
     </linearGradient>
-
-    <radialGradient id="smoothCupGrad" cx="35%" cy="28%" r="72%">
-      <stop offset="0%" stop-color="#52525B" />
-      <stop offset="48%" stop-color="#27272A" />
-      <stop offset="85%" stop-color="#18181B" />
-      <stop offset="100%" stop-color="#09090B" />
+    <radialGradient id="floorShadow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
     </radialGradient>
-
-    <linearGradient id="cushionSmoothGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#27272A" />
-      <stop offset="100%" stop-color="#09090B" />
-    </linearGradient>
-
-    <radialGradient id="silverDiscCap" cx="35%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="55%" stop-color="#E4E4E7" />
-      <stop offset="100%" stop-color="#9CA3AF" />
-    </radialGradient>
-
-    <radialGradient id="floorCastBlur" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#18181B" stop-opacity="0.24" />
-      <stop offset="65%" stop-color="#18181B" stop-opacity="0.07" />
-      <stop offset="100%" stop-color="#18181B" stop-opacity="0" />
-    </radialGradient>
-
-    <g id="smoothBeatsSilhouette">
-      <path d="M 96,296 C 96,154 156,74 250,74 C 344,74 404,154 404,296 L 378,296 C 378,168 328,100 250,100 C 172,100 122,168 122,296 Z" />
-      <rect x="82" y="236" width="66" height="156" rx="33" />
-      <rect x="352" y="236" width="66" height="156" rx="33" />
-    </g>
   </defs>
-
-  <ellipse cx="250" cy="436" rx="164" ry="12" fill="url(#floorCastBlur)" />
-
-  <use href="#smoothBeatsSilhouette" transform="translate(14, 12)" fill="#A1A1AA" fill-opacity="0.4" />
-
-  <g stroke="#111113" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M 118,284 C 118,164 170,98 250,98 C 330,98 382,164 382,284 L 364,284 C 364,176 318,116 250,116 C 182,116 136,176 136,284 Z" fill="url(#innerBandGrad)" />
-
-    <path d="M 94,284 C 94,148 156,72 250,72 C 344,72 406,148 406,284 L 378,284 C 378,164 326,98 250,98 C 174,98 122,164 122,284 Z" fill="url(#smoothArchGrad)" />
-
-    <path d="M 108,246 C 114,148 172,85 250,85 C 328,85 386,148 392,246" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.7" />
-
-    <rect x="126" y="242" width="28" height="146" rx="14" fill="url(#cushionSmoothGrad)" />
-    <rect x="78" y="238" width="62" height="154" rx="31" fill="url(#smoothCupGrad)" />
-    <path d="M 93,262 C 91,298 91,330 93,366" fill="none" stroke="#FFFFFF" stroke-width="2.2" opacity="0.24" />
-
-    <circle cx="107" cy="315" r="24" fill="url(#silverDiscCap)" stroke="#111113" stroke-width="2.5" />
-    <g fill="none" stroke="#18181B" stroke-width="3.8" stroke-linecap="round">
-      <line x1="101" y1="302" x2="101" y2="320" />
-      <circle cx="107.5" cy="319" r="6.5" />
-    </g>
-
-    <rect x="346" y="242" width="28" height="146" rx="14" fill="url(#cushionSmoothGrad)" />
-    <rect x="360" y="238" width="62" height="154" rx="31" fill="url(#smoothCupGrad)" />
-    <path d="M 407,262 C 409,298 409,330 407,366" fill="none" stroke="#FFFFFF" stroke-width="2.2" opacity="0.24" />
-
-    <circle cx="393" cy="315" r="24" fill="url(#silverDiscCap)" stroke="#111113" stroke-width="2.5" />
-    <g fill="none" stroke="#18181B" stroke-width="3.8" stroke-linecap="round">
-      <line x1="387" y1="302" x2="387" y2="320" />
-      <circle cx="393.5" cy="319" r="6.5" />
-    </g>
-  </g>
-
-  <g stroke-linecap="round">
-    <line x1="202" y1="292" x2="202" y2="338" stroke="#A1A1AA" stroke-width="6.5" />
-    <line x1="226" y1="274" x2="226" y2="356" stroke="#52525B" stroke-width="6.5" />
-    <line x1="250" y1="258" x2="250" y2="372" stroke="#18181B" stroke-width="6.5" />
-    <line x1="274" y1="274" x2="274" y2="356" stroke="#52525B" stroke-width="6.5" />
-    <line x1="298" y1="292" x2="298" y2="338" stroke="#A1A1AA" stroke-width="6.5" />
-  </g>
+  <ellipse cx="60" cy="113" rx="26" ry="3.8" fill="url(#floorShadow2)" />
+  <text x="60" y="92"
+        font-family="'Bravura', 'Petaluma', 'Noto Music Symbols', 'Noto Music', 'Apple Symbols', 'Segoe UI Symbol', serif"
+        font-size="68"
+        font-weight="700"
+        text-anchor="middle"
+        fill="url(#clefChrome)"
+        stroke="url(#clefEdge)"
+        stroke-width="1.2"
+        paint-order="stroke fill">&#119070;</text>
 </svg></span>
             <span class="col-loop-label">Music</span>
           </a>
@@ -654,10 +573,10 @@
     </section>
 
     <section class="section">
-      <h2 class="section-title" style="font-family:var(--font-body);font-weight:600;letter-spacing:1px;color:#171717;text-transform:uppercase;margin-top:14px;margin-bottom:14px">BEST SELLERS</h2>
+      <h2 class="section-title" style="font-family:'Oddval Variable',sans-serif;font-weight:600;letter-spacing:1px;color:#171717;text-transform:uppercase;margin-top:14px;margin-bottom:14px">BEST SELLERS</h2>
       <div class="bestsellers-wrap">
         <button class="bs-arrow bs-prev" onclick="Store.scrollBestsellers(-1)" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polyline points="15 18 9 12 15 6"/></svg></button>
-        <div class="bestsellers-track" id="bestsellers-track"></div>
+        <div class="bestsellers-track" id="bestsellers-track" data-lenis-prevent-touch></div>
         <button class="bs-arrow bs-next" onclick="Store.scrollBestsellers(1)" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polyline points="9 18 15 12 9 6"/></svg></button>
       </div>
       <div class="bs-counter"><span class="bs-counter-current">1</span> / <span class="bs-counter-total">4</span></div>
@@ -666,55 +585,55 @@
     <section class="testimonials">
       <div class="testimonials-inner">
         <div class="section-header">
-          <h2 class="section-title" style="font-family:var(--font-body);font-weight:600;letter-spacing:0;color:#171717;text-transform:none">Loved by everyone, everywhere. Don't miss out.</h2>
+          <h2 class="section-title" style="font-family:var(--font-body);font-weight:600;letter-spacing:0;color:#171717;text-transform:none">Your walls deserve better.</h2>
         </div>
         <div class="testimonials-wrap">
-          <div class="testimonials-track" id="testimonials-track">
+          <div class="testimonials-track" id="testimonials-track" data-lenis-prevent-touch>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/reviews/framed-posters-display-duo.webp" alt="Framed posters display on wall" loading="lazy"></div>
-              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg></div>
+              <div class="testimonial-media"><img draggable="false" src="/assets/images/reviews/framed-posters-display-duo.webp" alt="Framed posters display on wall" loading="lazy"></div>
+              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">شكراً عالمية الصراحة 🔥🤍</p>
               <p class="testimonial-author">@Ahmed K.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/reviews/tokyo-cityscape-poster-review.webp" alt="Tokyo cityscape framed poster on wall" loading="lazy"></div>
-              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg></div>
+              <div class="testimonial-media"><img draggable="false" src="/assets/images/reviews/tokyo-cityscape-poster-review.webp" alt="Tokyo cityscape framed poster on wall" loading="lazy"></div>
+              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">Super fast delivery and great quality 🔥</p>
               <p class="testimonial-author">@Sara M.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/reviews/red-racing-car-poster-review.webp" alt="Red racing car framed poster" loading="lazy"></div>
-              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg></div>
+              <div class="testimonial-media"><img draggable="false" src="/assets/images/reviews/red-racing-car-poster-review.webp" alt="Red racing car framed poster" loading="lazy"></div>
+              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">الجودة خرافية افضل محل لوحات ✨</p>
               <p class="testimonial-author">@Rami H.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/reviews/sports-car-poster-review.webp" alt="Sports car framed poster in living room" loading="lazy"></div>
-              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg></div>
+              <div class="testimonial-media"><img draggable="false" src="/assets/images/reviews/sports-car-poster-review.webp" alt="Sports car framed poster in living room" loading="lazy"></div>
+              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">وصلت الطلبيه و كانت فوق المسوطع ✨</p>
               <p class="testimonial-author">@Fatima A.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/reviews/tech-workspace-poster-review.webp" alt="Tech workspace with framed poster" loading="lazy"></div>
-              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg></div>
+              <div class="testimonial-media"><img draggable="false" src="/assets/images/reviews/tech-workspace-poster-review.webp" alt="Tech workspace with framed poster" loading="lazy"></div>
+              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">Best quality frames you can find in UAE</p>
               <p class="testimonial-author">@Omar S.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/reviews/framed-suv-poster-wall.webp" alt="Framed SUV poster on gallery wall" loading="lazy"></div>
-              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg></div>
+              <div class="testimonial-media"><img draggable="false" src="/assets/images/reviews/framed-suv-poster-wall.webp" alt="Framed SUV poster on gallery wall" loading="lazy"></div>
+              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">Love my gallery wall 🔥</p>
               <p class="testimonial-author">@Layla M.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/reviews/framed-suv-poster-countertop.webp" alt="Framed SUV poster on countertop" loading="lazy"></div>
-              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg></div>
+              <div class="testimonial-media"><img draggable="false" src="/assets/images/reviews/framed-suv-poster-countertop.webp" alt="Framed SUV poster on countertop" loading="lazy"></div>
+              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">Perfect for my daughter 🤍</p>
               <p class="testimonial-author">@Yasmin T.</p>
             </div>
             <div class="testimonial-card">
-              <div class="testimonial-media"><img src="/assets/images/reviews/framed-jet-fighter-poster.webp" alt="Framed jet fighter poster on wall" loading="lazy"></div>
-              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#1e1e1e"></path></svg></div>
+              <div class="testimonial-media"><img draggable="false" src="/assets/images/reviews/framed-jet-fighter-poster.webp" alt="Framed jet fighter poster on wall" loading="lazy"></div>
+              <div class="testimonial-stars"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 20 19" fill="none"><path d="M10 0L12.9389 5.95492L19.5106 6.90983L14.7553 11.5451L15.8779 18.0902L10 15L4.12215 18.0902L5.24472 11.5451L0.489435 6.90983L7.06107 5.95492L10 0Z" fill="#fccc0a"></path></svg></div>
               <p class="testimonial-text">The Ronaldo frame looks insane on my wall</p>
               <p class="testimonial-author">@Hamad K.</p>
             </div>
@@ -798,7 +717,7 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="/assets/js/app.js?v=11"></script>
+  <script src="/assets/js/app.js?v=18"></script>
   <script>
     document.getElementById('hamburger').addEventListener('click', () => {
       const menu = document.getElementById('mobile-menu');
@@ -840,7 +759,7 @@
   <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent" aria-describedby="cookie-desc">
     <button id="cookie-lang" class="cookie-lang-btn" aria-label="Toggle Arabic">AR</button>
     <div class="cookie-banner-title" data-en="How can we make them better?" data-ar="كيف يمكننا تحسينها؟">How can we make them better?</div>
-    <div class="cookie-banner-text" id="cookie-desc" data-en="By collecting statistics, cookies help us provide a safe and comfortable browsing experience. They also allow us to offer content tailored to your interests, giving you the best possible experience on our site." data-ar="بجمع الإحصائيات، تساعدنا ملفات تعريف الارتباط على توفير تجربة تصفح آ comfortable وآمنة. كما تتيح لنا تقديم محتوى مخصص لاهتماماتك، مما يمنحك أفضل تجربة ممكنة على موقعنا.">By collecting statistics, cookies help us provide a safe and comfortable browsing experience. They also allow us to offer content tailored to your interests, giving you the best possible experience on our site.</div>
+    <div class="cookie-banner-text" id="cookie-desc" data-en="By collecting statistics, cookies help us provide a safe and comfortable browsing experience. They also allow us to offer content tailored to your interests, giving you the best possible experience on our site." data-ar="بجمع الإحصائيات، تساعدنا ملفات تعريف الارتباط على توفير تجربة تصفح آمنة ومريحة. كما تتيح لنا تقديم محتوى مخصص لاهتماماتك، مما يمنحك أفضل تجربة ممكنة على موقعنا.">By collecting statistics, cookies help us provide a safe and comfortable browsing experience. They also allow us to offer content tailored to your interests, giving you the best possible experience on our site.</div>
     <div class="cookie-banner-link"><a href="/privacy/" target="_blank" rel="noopener noreferrer" data-en="Privacy policy ›" data-ar="› سياسة الخصوصية">Privacy policy ›</a></div>
     <div class="cookie-banner-btns">
       <button id="cookie-decline" class="cookie-decline" aria-label="Decline cookies" data-en="Decline" data-ar="رفض">Decline</button>
@@ -886,7 +805,7 @@
             if (el.tagName === 'A') el.textContent = text;
             else el.innerHTML = text;
           });
-          document.getElementById('cookie-banner').style.fontFamily = isAr ? "'Readex Pro',var(--font-body)" : 'var(--font-body)';
+          document.getElementById('cookie-banner').style.fontFamily = isAr ? "'DIN Next LT Arabic',var(--font-body)" : 'var(--font-body)';
           document.getElementById('cookie-banner').style.direction = isAr ? 'rtl' : 'ltr';
         });
         banner.addEventListener('keydown', (e) => {
