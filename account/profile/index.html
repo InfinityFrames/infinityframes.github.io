@@ -441,5 +441,68 @@
     window.lenis = new Lenis({ duration: 1.4, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true, touchMultiplier: 1.6 });
     (function raf(t) { window.lenis.raf(t); requestAnimationFrame(raf); })(performance.now());
   </script>
-</body>
+<style>.cookie-banner-title{font-family:'Oddval Variable',var(--font-body)}</style>
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent" aria-describedby="cookie-desc">
+    <button id="cookie-lang" class="cookie-lang-btn" aria-label="Toggle Arabic">AR</button>
+    <div class="cookie-banner-title" data-en="How can we make them better?" data-ar="كيف يمكننا تحسينها؟">How can we make them better?</div>
+    <div class="cookie-banner-text" id="cookie-desc" data-en="By collecting statistics, cookies help us provide a safe and comfortable browsing experience. They also allow us to offer content tailored to your interests, giving you the best possible experience on our site." data-ar="بجمع الإحصائيات، تساعدنا ملفات تعريف الارتباط على توفير تجربة تصفح آمنة ومريحة. كما تتيح لنا تقديم محتوى مخصص لاهتماماتك، مما يمنحك أفضل تجربة ممكنة على موقعنا.">By collecting statistics, cookies help us provide a safe and comfortable browsing experience. They also allow us to offer content tailored to your interests, giving you the best possible experience on our site.</div>
+    <div class="cookie-banner-link"><a href="/privacy/" target="_blank" rel="noopener noreferrer" data-en="Privacy policy ›" data-ar="› سياسة الخصوصية">Privacy policy ›</a></div>
+    <div class="cookie-banner-btns">
+      <button id="cookie-decline" class="cookie-decline" aria-label="Decline cookies" data-en="Decline" data-ar="رفض">Decline</button>
+      <button id="cookie-accept" class="cookie-accept" aria-label="Accept all cookies" data-en="Accept all" data-ar="قبول الكل">Accept all</button>
+    </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (!localStorage.getItem('cookies-accepted')) {
+        const banner = document.getElementById('cookie-banner');
+        banner.classList.add('show');
+        document.documentElement.style.overflow = 'hidden';
+        document.body.style.overflow = 'hidden';
+        if (window.lenis) window.lenis.stop();
+        let nudgeT;
+        const nudge = () => { banner.classList.remove('nudge'); void banner.offsetWidth; banner.classList.add('nudge'); clearTimeout(nudgeT); nudgeT = setTimeout(() => banner.classList.remove('nudge'), 700); };
+        const lockScroll = (e) => { if (e.cancelable) e.preventDefault(); nudge(); };
+        const lockKeys = (e) => { if (['PageDown','PageUp','ArrowDown','ArrowUp','Home','End',' '].includes(e.key)) nudge(); };
+        document.addEventListener('wheel', lockScroll, { passive: false });
+        document.addEventListener('touchmove', lockScroll, { passive: false });
+        document.addEventListener('keydown', lockKeys);
+        setTimeout(() => document.getElementById('cookie-accept').focus({ preventScroll: true }), 400);
+        const dismiss = () => {
+          localStorage.setItem('cookies-accepted', 'true');
+          document.documentElement.style.overflow = '';
+          document.body.style.overflow = '';
+          document.removeEventListener('wheel', lockScroll);
+          document.removeEventListener('touchmove', lockScroll);
+          document.removeEventListener('keydown', lockKeys);
+          if (window.lenis) window.lenis.start();
+          banner.classList.remove('nudge');
+          banner.classList.remove('show');
+          setTimeout(() => { banner.style.display = 'none'; }, 400);
+        };
+        document.getElementById('cookie-accept').addEventListener('click', dismiss);
+        document.getElementById('cookie-decline').addEventListener('click', dismiss);
+        document.getElementById('cookie-lang').addEventListener('click', () => {
+          const btn = document.getElementById('cookie-lang');
+          const isAr = btn.textContent.trim() === 'AR';
+          btn.textContent = isAr ? 'EN' : 'AR';
+          document.querySelectorAll('#cookie-banner [data-en]').forEach(el => {
+            const text = isAr ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+            if (el.tagName === 'A') el.textContent = text;
+            else el.innerHTML = text;
+          });
+          document.getElementById('cookie-banner').style.fontFamily = isAr ? "'DIN Next LT Arabic',var(--font-body)" : 'var(--font-body)';
+          document.getElementById('cookie-banner').style.direction = isAr ? 'rtl' : 'ltr';
+        });
+        banner.addEventListener('keydown', (e) => {
+          if (e.key === 'Tab') {
+            const btns = banner.querySelectorAll('button');
+            if (e.shiftKey && document.activeElement === btns[0]) { e.preventDefault(); btns[btns.length - 1].focus(); }
+            else if (!e.shiftKey && document.activeElement === btns[btns.length - 1]) { e.preventDefault(); btns[0].focus(); }
+          }
+        });
+      }
+    });
+  </script>
+  </body>
 </html>
