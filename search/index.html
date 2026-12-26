@@ -252,7 +252,7 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="/assets/js/app.js?v=18"></script>
+  <script src="/assets/js/app.js?v=19"></script>
   <script>
     document.getElementById('hamburger').addEventListener('click', () => {
       const menu = document.getElementById('mobile-menu');
@@ -304,7 +304,7 @@
         html += '<div class="search-products"><div class="search-products-label">Products</div>';
         matched.slice(0, 5).forEach(p => {
           html += '<a href="/products/' + p.id + '/" class="search-product-item" target="_blank">' +
-            '<img draggable="false" src="/assets/images/Porducts/' + p.image + '" class="search-product-img" alt="' + p.name + '">' +
+            '<img draggable="false" src="/assets/images/Products/' + p.image + '" class="search-product-img" alt="' + p.name + '">' +
             '<span class="search-product-name">' + p.name + '</span></a>';
         });
         html += '</div></div>';
